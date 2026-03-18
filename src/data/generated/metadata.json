@@ -1,0 +1,28 @@
+{
+  "totalGenerated": 5000,
+  "bands": {
+    "beginner": 800,
+    "intermediate": 1117,
+    "advanced": 3083
+  },
+  "packCounts": {
+    "daily-essentials": 3895,
+    "food-groceries": 189,
+    "emotions": 60,
+    "time-schedule": 55,
+    "shopping": 43,
+    "social-smalltalk": 51,
+    "body-appearance": 119,
+    "work-office": 64,
+    "transport": 65,
+    "healthcare": 49,
+    "education": 35,
+    "immigration-pr": 19,
+    "legal-admin": 37,
+    "housing-apartment": 110,
+    "technology": 28,
+    "weather": 66,
+    "travel": 21,
+    "nature": 94
+  }
+}

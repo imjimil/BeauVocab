@@ -3,6 +3,7 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { SessionCard } from "@/lib/types";
 import { TagChip } from "./TagChip";
+import { haptic, playSound } from "@/lib/feedback";
 
 interface WordCardProps {
   card: SessionCard;
@@ -12,6 +13,16 @@ interface WordCardProps {
 
 export function WordCard({ card, isRevealed, onReveal }: WordCardProps) {
   const { item } = card;
+
+  const handleReveal = () => {
+    haptic("reveal");
+    playSound("flip");
+    onReveal();
+  };
+
+  const posLabel = item.pos
+    ? `${item.pos}${item.gender === "m" ? " (m)" : item.gender === "f" ? " (f)" : ""}`
+    : "";
 
   return (
     <motion.div
@@ -30,18 +41,19 @@ export function WordCard({ card, isRevealed, onReveal }: WordCardProps) {
           border: "1px solid var(--border)",
         }}
       >
-        {/* New badge */}
         {card.isNew && (
           <div
             className="absolute top-3 right-3 px-2 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wider"
-            style={{ background: "var(--secondary-soft)", color: "var(--secondary)" }}
+            style={{
+              background: "var(--secondary-soft)",
+              color: "var(--secondary)",
+            }}
           >
             New
           </div>
         )}
 
         <div className="p-6 pb-4">
-          {/* Tags */}
           <div className="flex flex-wrap gap-1.5 mb-4">
             {item.isQuebec && <TagChip tag="quebec" />}
             {item.tags
@@ -53,14 +65,16 @@ export function WordCard({ card, isRevealed, onReveal }: WordCardProps) {
             {item.type === "expression" && (
               <span
                 className="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-semibold tracking-wide uppercase"
-                style={{ background: "var(--bg-subtle)", color: "var(--text-muted)" }}
+                style={{
+                  background: "var(--bg-subtle)",
+                  color: "var(--text-muted)",
+                }}
               >
                 Expression
               </span>
             )}
           </div>
 
-          {/* French word */}
           <h2
             className="font-display text-3xl font-extrabold leading-tight mb-1"
             style={{ color: "var(--text)" }}
@@ -68,7 +82,15 @@ export function WordCard({ card, isRevealed, onReveal }: WordCardProps) {
             {item.french}
           </h2>
 
-          {/* Prompt */}
+          {posLabel && (
+            <p
+              className="text-xs font-medium mt-1"
+              style={{ color: "var(--text-muted)" }}
+            >
+              {posLabel}
+            </p>
+          )}
+
           {!isRevealed && (
             <p
               className="text-sm mt-2 italic"
@@ -79,7 +101,6 @@ export function WordCard({ card, isRevealed, onReveal }: WordCardProps) {
           )}
         </div>
 
-        {/* Revealed section */}
         <AnimatePresence>
           {isRevealed && (
             <motion.div
@@ -96,7 +117,6 @@ export function WordCard({ card, isRevealed, onReveal }: WordCardProps) {
                   background: "var(--bg-subtle)",
                 }}
               >
-                {/* English translation */}
                 <p
                   className="text-xl font-display font-bold mb-3"
                   style={{ color: "var(--primary)" }}
@@ -104,23 +124,25 @@ export function WordCard({ card, isRevealed, onReveal }: WordCardProps) {
                   {item.english}
                 </p>
 
-                {/* Example */}
-                <div className="space-y-1">
-                  <p
-                    className="text-sm font-medium"
-                    style={{ color: "var(--text)" }}
-                  >
-                    &ldquo;{item.example}&rdquo;
-                  </p>
-                  <p
-                    className="text-sm"
-                    style={{ color: "var(--text-secondary)" }}
-                  >
-                    {item.exampleTranslation}
-                  </p>
-                </div>
+                {item.example && (
+                  <div className="space-y-1">
+                    <p
+                      className="text-sm font-medium"
+                      style={{ color: "var(--text)" }}
+                    >
+                      &ldquo;{item.example}&rdquo;
+                    </p>
+                    {item.exampleTranslation && (
+                      <p
+                        className="text-sm"
+                        style={{ color: "var(--text-secondary)" }}
+                      >
+                        {item.exampleTranslation}
+                      </p>
+                    )}
+                  </div>
+                )}
 
-                {/* Hint */}
                 {item.hint && (
                   <div
                     className="mt-3 flex items-start gap-2 px-3 py-2 rounded-lg text-xs"
@@ -138,12 +160,11 @@ export function WordCard({ card, isRevealed, onReveal }: WordCardProps) {
           )}
         </AnimatePresence>
 
-        {/* Reveal button */}
         {!isRevealed && (
           <div className="px-6 pb-6 pt-2">
             <motion.button
               whileTap={{ scale: 0.97 }}
-              onClick={onReveal}
+              onClick={handleReveal}
               className="w-full py-3.5 rounded-xl font-display font-bold text-base text-white cursor-pointer transition-colors"
               style={{ background: "var(--primary)" }}
             >

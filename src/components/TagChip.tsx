@@ -17,6 +17,10 @@ const TAG_STYLES: Record<string, { bg: string; text: string }> = {
   shopping: { bg: "#FFFBEB", text: "#D97706" },
   weather: { bg: "var(--accent-blue-soft)", text: "var(--accent-blue)" },
   emotions: { bg: "#FDF2F8", text: "#DB2777" },
+  education: { bg: "var(--accent-purple-soft)", text: "var(--accent-purple)" },
+  nature: { bg: "#ECFDF5", text: "#059669" },
+  technology: { bg: "#EEF2FF", text: "#6366F1" },
+  travel: { bg: "#FFF7ED", text: "#EA580C" },
 };
 
 const TAG_LABELS: Record<string, string> = {
@@ -34,6 +38,10 @@ const TAG_LABELS: Record<string, string> = {
   shopping: "Shopping",
   weather: "Weather",
   emotions: "Emotions",
+  education: "Education",
+  nature: "Nature",
+  technology: "Tech",
+  travel: "Travel",
 };
 
 interface TagChipProps {

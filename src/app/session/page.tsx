@@ -13,8 +13,8 @@ export default function SessionPage() {
   const {
     sessionQueue,
     sessionIndex,
-    isSessionActive,
     isRevealed,
+    isLoadingSession,
     revealCard,
     rateCard,
     endSession,
@@ -22,12 +22,13 @@ export default function SessionPage() {
   } = useAppStore();
 
   useEffect(() => {
-    if (sessionQueue.length === 0) {
+    if (sessionQueue.length === 0 && !isLoadingSession) {
       startSession();
     }
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const isComplete = sessionIndex >= sessionQueue.length && sessionQueue.length > 0;
+  const isComplete =
+    sessionIndex >= sessionQueue.length && sessionQueue.length > 0;
   const currentCard = sessionQueue[sessionIndex];
   const progress =
     sessionQueue.length > 0 ? sessionIndex / sessionQueue.length : 0;
@@ -36,24 +37,50 @@ export default function SessionPage() {
     return <SessionComplete />;
   }
 
-  if (!currentCard) {
+  if (isLoadingSession || !currentCard) {
     return (
       <div className="flex flex-col items-center justify-center min-h-[60vh] px-6 text-center">
-        <div className="text-4xl mb-4">📚</div>
-        <h2 className="font-display text-xl font-bold mb-2" style={{ color: "var(--text)" }}>
-          No cards available
-        </h2>
-        <p className="text-sm mb-6" style={{ color: "var(--text-secondary)" }}>
-          All words are scheduled for later. Come back soon!
-        </p>
-        <motion.button
-          whileTap={{ scale: 0.97 }}
-          onClick={() => router.push("/")}
-          className="px-6 py-3 rounded-xl font-display font-bold text-sm text-white cursor-pointer"
-          style={{ background: "var(--primary)" }}
-        >
-          Back Home
-        </motion.button>
+        {isLoadingSession ? (
+          <>
+            <div
+              className="w-10 h-10 rounded-full border-[3px] border-t-transparent animate-spin mb-4"
+              style={{
+                borderColor: "var(--border)",
+                borderTopColor: "transparent",
+              }}
+            />
+            <p
+              className="text-sm font-medium"
+              style={{ color: "var(--text-secondary)" }}
+            >
+              Loading words...
+            </p>
+          </>
+        ) : (
+          <>
+            <div className="text-4xl mb-4">📚</div>
+            <h2
+              className="font-display text-xl font-bold mb-2"
+              style={{ color: "var(--text)" }}
+            >
+              No cards available
+            </h2>
+            <p
+              className="text-sm mb-6"
+              style={{ color: "var(--text-secondary)" }}
+            >
+              All words are scheduled for later. Come back soon!
+            </p>
+            <motion.button
+              whileTap={{ scale: 0.97 }}
+              onClick={() => router.push("/")}
+              className="px-6 py-3 rounded-xl font-display font-bold text-sm text-white cursor-pointer"
+              style={{ background: "var(--primary)" }}
+            >
+              Back Home
+            </motion.button>
+          </>
+        )}
       </div>
     );
   }
@@ -71,7 +98,16 @@ export default function SessionPage() {
           className="w-9 h-9 flex items-center justify-center rounded-full cursor-pointer"
           style={{ background: "var(--bg-subtle)" }}
         >
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-secondary)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="var(--text-secondary)"
+            strokeWidth="2.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
             <path d="M18 6L6 18M6 6l12 12" />
           </svg>
         </motion.button>

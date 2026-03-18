@@ -57,6 +57,8 @@ const DEFAULT_SETTINGS: UserSettings = {
   dailyReviews: 15,
   includeQuebecSlang: true,
   sessionSize: 12,
+  soundEnabled: true,
+  hapticEnabled: true,
 };
 
 export function getSettings(): UserSettings {

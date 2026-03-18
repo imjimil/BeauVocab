@@ -16,7 +16,11 @@ export type Tag =
   | "shopping"
   | "weather"
   | "emotions"
-  | "quebec";
+  | "quebec"
+  | "education"
+  | "nature"
+  | "technology"
+  | "travel";
 
 export interface VocabItem {
   id: string;
@@ -31,6 +35,8 @@ export interface VocabItem {
   exampleTranslation: string;
   packId: string;
   hint?: string;
+  pos?: string;
+  gender?: string;
 }
 
 export interface Pack {
@@ -58,6 +64,8 @@ export interface UserSettings {
   dailyReviews: number;
   includeQuebecSlang: boolean;
   sessionSize: number;
+  soundEnabled: boolean;
+  hapticEnabled: boolean;
 }
 
 export interface StreakData {
@@ -72,4 +80,10 @@ export interface SessionCard {
   item: VocabItem;
   reviewState: ReviewState;
   isNew: boolean;
+}
+
+export interface VocabMetadata {
+  totalGenerated: number;
+  bands: Record<DifficultyBand, number>;
+  packCounts: Record<string, number>;
 }

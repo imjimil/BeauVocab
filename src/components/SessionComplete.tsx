@@ -5,19 +5,28 @@ import { useAppStore } from "@/lib/store";
 import { Confetti } from "./Confetti";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import { haptic, playSound } from "@/lib/feedback";
 
 export function SessionComplete() {
   const router = useRouter();
   const { sessionWordsReviewed, streak } = useAppStore();
   const [showConfetti, setShowConfetti] = useState(false);
 
-  useEffect(() => {
-    const timer = setTimeout(() => setShowConfetti(true), 200);
-    return () => clearTimeout(timer);
-  }, []);
-
   const isStreakMilestone =
     streak.currentStreak > 0 && streak.currentStreak % 5 === 0;
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setShowConfetti(true);
+      haptic("complete");
+      if (isStreakMilestone) {
+        playSound("streak");
+      } else {
+        playSound("complete");
+      }
+    }, 200);
+    return () => clearTimeout(timer);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <>
@@ -31,38 +40,65 @@ export function SessionComplete() {
         <motion.div
           initial={{ scale: 0 }}
           animate={{ scale: 1 }}
-          transition={{ delay: 0.1, type: "spring", stiffness: 300, damping: 20 }}
+          transition={{
+            delay: 0.1,
+            type: "spring",
+            stiffness: 300,
+            damping: 20,
+          }}
           className="text-6xl mb-6"
         >
           {isStreakMilestone ? "🎉" : "✨"}
         </motion.div>
 
-        <h2 className="font-display text-2xl font-extrabold mb-2" style={{ color: "var(--text)" }}>
+        <h2
+          className="font-display text-2xl font-extrabold mb-2"
+          style={{ color: "var(--text)" }}
+        >
           Session Complete!
         </h2>
 
-        <p className="text-base mb-6" style={{ color: "var(--text-secondary)" }}>
+        <p
+          className="text-base mb-6"
+          style={{ color: "var(--text-secondary)" }}
+        >
           You reviewed{" "}
           <span className="font-bold" style={{ color: "var(--primary)" }}>
-            {sessionWordsReviewed} word{sessionWordsReviewed !== 1 ? "s" : ""}
+            {sessionWordsReviewed} word
+            {sessionWordsReviewed !== 1 ? "s" : ""}
           </span>
         </p>
 
         <div className="flex items-center gap-6 mb-8">
           <div className="text-center">
-            <div className="text-2xl font-display font-extrabold" style={{ color: "var(--primary)" }}>
+            <div
+              className="text-2xl font-display font-extrabold"
+              style={{ color: "var(--primary)" }}
+            >
               🔥 {streak.currentStreak}
             </div>
-            <div className="text-xs font-medium mt-0.5" style={{ color: "var(--text-muted)" }}>
+            <div
+              className="text-xs font-medium mt-0.5"
+              style={{ color: "var(--text-muted)" }}
+            >
               Day Streak
             </div>
           </div>
-          <div className="w-px h-8" style={{ background: "var(--border)" }} />
+          <div
+            className="w-px h-8"
+            style={{ background: "var(--border)" }}
+          />
           <div className="text-center">
-            <div className="text-2xl font-display font-extrabold" style={{ color: "var(--secondary)" }}>
+            <div
+              className="text-2xl font-display font-extrabold"
+              style={{ color: "var(--secondary)" }}
+            >
               {streak.totalWordsLearned}
             </div>
-            <div className="text-xs font-medium mt-0.5" style={{ color: "var(--text-muted)" }}>
+            <div
+              className="text-xs font-medium mt-0.5"
+              style={{ color: "var(--text-muted)" }}
+            >
               Total Reviews
             </div>
           </div>
@@ -74,7 +110,10 @@ export function SessionComplete() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5 }}
             className="text-sm font-semibold mb-6 px-4 py-2 rounded-xl"
-            style={{ background: "var(--primary-soft)", color: "var(--primary)" }}
+            style={{
+              background: "var(--primary-soft)",
+              color: "var(--primary)",
+            }}
           >
             {streak.currentStreak} day streak! Keep it up! 🚀
           </motion.p>
@@ -91,9 +130,9 @@ export function SessionComplete() {
           </motion.button>
           <motion.button
             whileTap={{ scale: 0.97 }}
-            onClick={() => {
+            onClick={async () => {
               const store = useAppStore.getState();
-              store.startSession();
+              await store.startSession();
               router.push("/session");
             }}
             className="w-full py-3 rounded-xl font-display font-semibold text-sm cursor-pointer border"

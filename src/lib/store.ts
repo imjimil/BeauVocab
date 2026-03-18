@@ -24,7 +24,7 @@ import {
   recordSession,
   saveAllReviewStates,
 } from "@/lib/storage";
-import { getAllItems } from "@/lib/content";
+import { getSessionItems, getTotalCount, getPackCounts } from "@/lib/content";
 
 interface AppState {
   reviewStates: Record<string, ReviewState>;
@@ -36,19 +36,20 @@ interface AppState {
   isRevealed: boolean;
   sessionWordsReviewed: number;
   isHydrated: boolean;
+  isLoadingSession: boolean;
+  totalItemCount: number;
+  packCounts: Record<string, number>;
 
   hydrate: () => void;
+  loadCounts: () => Promise<void>;
 
-  // Session
-  startSession: (packId?: string) => void;
+  startSession: (packId?: string) => Promise<void>;
   revealCard: () => void;
   rateCard: (rating: Rating) => void;
   endSession: () => void;
 
-  // Settings
   updateSettings: (partial: Partial<UserSettings>) => void;
 
-  // Data queries
   getDueCount: () => number;
   getNewCount: () => number;
   getPackProgress: (packId: string) => {
@@ -65,6 +66,8 @@ export const useAppStore = create<AppState>((set, get) => ({
     dailyReviews: 15,
     includeQuebecSlang: true,
     sessionSize: 12,
+    soundEnabled: true,
+    hapticEnabled: true,
   },
   streak: {
     currentStreak: 0,
@@ -79,82 +82,103 @@ export const useAppStore = create<AppState>((set, get) => ({
   isRevealed: false,
   sessionWordsReviewed: 0,
   isHydrated: false,
+  isLoadingSession: false,
+  totalItemCount: 0,
+  packCounts: {},
 
   hydrate: () => {
     const reviewStates = getAllReviewStates();
     const settings = getSettings();
     const streak = getStreak();
     set({ reviewStates, settings, streak, isHydrated: true });
+
+    get().loadCounts();
   },
 
-  startSession: (packId?: string) => {
-    const state = get();
-    const allItems = getAllItems();
-    const settings = state.settings;
+  loadCounts: async () => {
+    const [total, packCts] = await Promise.all([
+      getTotalCount(),
+      getPackCounts(),
+    ]);
+    set({ totalItemCount: total, packCounts: packCts });
+  },
 
-    const filteredItems = allItems.filter((item) => {
-      if (packId && item.packId !== packId) return false;
-      if (!settings.includeQuebecSlang && item.isQuebec) return false;
-      return true;
-    });
+  startSession: async (packId?: string) => {
+    set({ isLoadingSession: true });
 
-    const reviewStates = { ...state.reviewStates };
+    try {
+      const state = get();
+      const settings = state.settings;
 
-    // Ensure all items have a review state
-    filteredItems.forEach((item) => {
-      if (!reviewStates[item.id]) {
-        reviewStates[item.id] = createInitialReviewState(item.id);
+      const filteredItems = await getSessionItems(
+        packId,
+        settings.includeQuebecSlang
+      );
+
+      const reviewStates = { ...state.reviewStates };
+
+      filteredItems.forEach((item) => {
+        if (!reviewStates[item.id]) {
+          reviewStates[item.id] = createInitialReviewState(item.id);
+        }
+      });
+
+      const dueItems: VocabItem[] = [];
+      const newItems: VocabItem[] = [];
+
+      filteredItems.forEach((item) => {
+        const rs = reviewStates[item.id];
+        if (isNew(rs)) {
+          newItems.push(item);
+        } else if (isDue(rs)) {
+          dueItems.push(item);
+        }
+      });
+
+      const sessionSize = settings.sessionSize;
+      const maxNew = Math.min(
+        settings.dailyNewWords,
+        Math.floor(sessionSize / 3)
+      );
+
+      const selectedDue = dueItems
+        .sort(
+          (a, b) =>
+            reviewStates[a.id].nextReviewAt - reviewStates[b.id].nextReviewAt
+        )
+        .slice(0, sessionSize - maxNew);
+
+      const selectedNew = newItems
+        .sort((a, b) => a.rank - b.rank)
+        .slice(0, Math.max(maxNew, sessionSize - selectedDue.length));
+
+      const combined = [...selectedDue, ...selectedNew].slice(0, sessionSize);
+
+      for (let i = combined.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [combined[i], combined[j]] = [combined[j], combined[i]];
       }
-    });
 
-    // Separate due and new items
-    const dueItems: VocabItem[] = [];
-    const newItems: VocabItem[] = [];
+      const queue: SessionCard[] = combined.map((item) => ({
+        item,
+        reviewState: reviewStates[item.id],
+        isNew: isNew(reviewStates[item.id]),
+      }));
 
-    filteredItems.forEach((item) => {
-      const rs = reviewStates[item.id];
-      if (isNew(rs)) {
-        newItems.push(item);
-      } else if (isDue(rs)) {
-        dueItems.push(item);
-      }
-    });
-
-    // Build session: due cards first, then new cards up to settings limit
-    const sessionSize = settings.sessionSize;
-    const maxNew = Math.min(settings.dailyNewWords, Math.floor(sessionSize / 3));
-
-    const selectedDue = dueItems
-      .sort((a, b) => reviewStates[a.id].nextReviewAt - reviewStates[b.id].nextReviewAt)
-      .slice(0, sessionSize - maxNew);
-
-    const selectedNew = newItems
-      .sort((a, b) => a.rank - b.rank)
-      .slice(0, Math.max(maxNew, sessionSize - selectedDue.length));
-
-    const combined = [...selectedDue, ...selectedNew].slice(0, sessionSize);
-
-    // Shuffle to mix due and new
-    for (let i = combined.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [combined[i], combined[j]] = [combined[j], combined[i]];
+      saveAllReviewStates(reviewStates);
+      set({
+        reviewStates,
+        sessionQueue: queue,
+        sessionIndex: 0,
+        isSessionActive: true,
+        isRevealed: false,
+        sessionWordsReviewed: 0,
+        isLoadingSession: false,
+      });
+    } catch (error) {
+      console.error("Failed to start session:", error);
+      set({ isLoadingSession: false });
     }
-
-    const queue: SessionCard[] = combined.map((item) => ({
-      item,
-      reviewState: reviewStates[item.id],
-      isNew: isNew(reviewStates[item.id]),
-    }));
-
-    saveAllReviewStates(reviewStates);
-    set({
-      reviewStates,
-      sessionQueue: queue,
-      sessionIndex: 0,
-      isSessionActive: true,
-      isRevealed: false,
-      sessionWordsReviewed: 0,
-    });
   },
 
   revealCard: () => {
@@ -170,7 +194,10 @@ export const useAppStore = create<AppState>((set, get) => ({
     const card = sessionQueue[sessionIndex];
     const newReviewState = processRating(card.reviewState, rating);
 
-    const newReviewStates = { ...reviewStates, [card.item.id]: newReviewState };
+    const newReviewStates = {
+      ...reviewStates,
+      [card.item.id]: newReviewState,
+    };
     saveReviewState(newReviewState);
 
     const nextIndex = sessionIndex + 1;
@@ -225,29 +252,26 @@ export const useAppStore = create<AppState>((set, get) => ({
   },
 
   getNewCount: () => {
-    const allItems = getAllItems();
-    const { reviewStates } = get();
-    return allItems.filter((item) => {
-      const rs = reviewStates[item.id];
-      return !rs || isNew(rs);
-    }).length;
+    const { totalItemCount, reviewStates } = get();
+    const reviewedCount = Object.values(reviewStates).filter(
+      (rs) => !isNew(rs)
+    ).length;
+    return Math.max(0, totalItemCount - reviewedCount);
   },
 
   getPackProgress: (packId: string) => {
-    const allItems = getAllItems().filter((item) => item.packId === packId);
-    const { reviewStates } = get();
-    const total = allItems.length;
+    const { packCounts, reviewStates } = get();
+    const total = packCounts[packId] || 0;
     let learned = 0;
     let mastered = 0;
 
-    allItems.forEach((item) => {
-      const rs = reviewStates[item.id];
-      if (rs && !isNew(rs)) {
+    Object.values(reviewStates).forEach((rs) => {
+      if (!isNew(rs)) {
         learned++;
         if (rs.interval >= 21) mastered++;
       }
     });
 
-    return { total, learned, mastered };
+    return { total, learned: Math.min(learned, total), mastered: Math.min(mastered, total) };
   },
 }));
