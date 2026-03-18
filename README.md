@@ -1,47 +1,61 @@
-# BeauVocab
+# ⚜️ BeauVocab
 
-A mobile-first French vocabulary web app designed for life in Québec. Built with spaced repetition, playful micro-animations, and a curated word set focused on what you actually need — immigration, work, housing, healthcare, daily life, and uniquely Québécois expressions.
+<img src="./public/icon-192.png" alt="BeauVocab Icon" width="120" height="120" align="right" style="border-radius: 20px;" />
 
-No accounts. No servers. Everything runs locally.
+A beautiful, mobile-first French vocabulary Progressive Web App (PWA) specifically designed for life in **Québec**. Built with an intelligent spaced repetition system (SRS), fluid micro-animations, and a curated word set focused on real-world needs — immigration, work, housing, healthcare, daily life, and uniquely Québécois expressions.
 
-## Features
+No accounts. No servers. Everything runs strictly locally on your device.
 
-- **Spaced Repetition** — SM-2 inspired algorithm adapts to how well you know each word
-- **Curated + Generated Vocabulary** — Core curated set plus auto-generated bands (beginner / intermediate / advanced)
-- **Québec-Focused** — Includes colloquial terms like *char*, *dépanneur*, *pantoute*, and cultural notes
-- **Topic Packs** — Daily Essentials, Work, Immigration & PR, Housing, Healthcare, Food, Social, and more
-- **Short Sessions** — 12 cards per session by default, configurable, with optional auto-reveal
-- **Streak Tracking** — Local streak counter to build a daily habit
-- **Offline-Ready** — All data stored in localStorage
-- **Pack Progress** — Per-pack learned/mastered counts and progress bars
-- **List View & Mini Sessions** — Browse words in each pack, filter by status, and spin up ad‑hoc review sessions from a list
+## ✨ Features
 
-## Tech Stack
+- **Spaced Repetition (SRS)** — An SM-2 inspired algorithm that adapts to how well you know each word, optimizing your learning curve.
+- **Curated & Generated Vocabulary** — A meticulously curated core set, supplemented by automatically generated frequency bands (Beginner, Intermediate, Advanced) up to 5,000 words.
+- **Strictly Québec-Focused** — Learn colloquial terms like *char*, *dépanneur*, *pantoute*, alongside cultural notes essential for integration.
+- **Targeted Topic Packs** — Master vocabulary for specific life events: Daily Essentials, Work, Immigration & PR, Housing, Healthcare, Food, Social, and more.
+- **Bite-Sized Sessions** — Configurable session lengths (default 12 cards) with optional auto-reveal for rapid learning.
+- **Offline-First PWA** — Installable to your home screen on iOS and Android. No internet connection required after the first load.
+- **Habit Tracking** — Local streak tracking to build a consistent daily learning habit.
+- **Progress Tracking** — Per-pack learned and mastered counts visualized with clean progress rings.
+- **List View & Ad-Hoc Reviews** — Browse words in each pack, filter by status, and instantly spin up quick ad-hoc review sessions for specific words.
 
-- **Next.js 16** + TypeScript
-- **Tailwind CSS v4** for styling
-- **Framer Motion** for animations
-- **Zustand** for state management
-- **localStorage** for persistence
+## 🛠 Tech Stack
 
-## Getting Started
+BeauVocab is built on a modern web stack designed for performance:
+- **Framework:** Next.js 16 (App Router) + TypeScript
+- **Styling:** Tailwind CSS v4
+- **Animations:** Framer Motion
+- **State Management:** Zustand
+- **Persistence:** LocalStorage 
+- **PWA:** `next-pwa` (with tailored offline caching and standard maskable app icons)
+
+## 🚀 Getting Started
 
 ```bash
+# Install dependencies
 npm install
+
+# Start the development server
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) on your phone or browser.
+Open [http://localhost:3000](http://localhost:3000) on your phone or browser. You can also "Add to Home Screen" to install it as a standalone app!
 
-## Project Structure
+## 📁 Project Architecture
 
 ```
-src/
-├── app/          # Next.js pages (Home, Session, Packs, Pack Detail, Settings)
-├── components/   # UI components (WordCard, PackCard, PackWordList, DifficultyButtons, etc.)
-├── data/         # Curated vocabulary, generated word bands, pack definitions
-├── hooks/        # Custom React hooks
-└── lib/          # SRS engine, storage layer, content helpers, Zustand store, types
-scripts/
-└── audit-examples.mjs  # Heuristic checker for low-quality example sentences in generated vocab (Deprecated - used only once to audit the generated vocab)
+BeauVocab/
+├── src/
+│   ├── app/          # Next.js App Router (Home, Session, Packs, Settings)
+│   ├── components/   # Modular UI elements (WordCard, PackWordList, ProgressRing)
+│   ├── data/         # Curated vocabulary lists & generated JSON bundles
+│   ├── hooks/        # Custom React hooks
+│   └── lib/          # Core Logic: SRS engine, LocalStorage, Zustand Store, Types
+├── public/           # PWA Assets (App Icons, Manifest, Service Worker)
+└── scripts/          # Automated data pipelines and auditing
+    ├── build-vocab.py      # Combines Lexique3 and Word2Word to generate the 5k vocab DB
+    └── audit-examples.mjs  # Automated quality checker for translated example sentences (Deprecated - used only once to audit the generated vocab)
 ```
+
+## 📜 License
+
+MIT License. Free to use and modify for your own learning projects!
