@@ -1,0 +1,5416 @@
+{
+  "generatedAt": "2026-03-18T20:17:01.557Z",
+  "scannedItems": 5000,
+  "flaggedItems": 464,
+  "findings": [
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-9c2f92",
+      "french": "meme",
+      "english": "same / still",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-136215",
+      "french": "tunnel",
+      "english": "tunnels",
+      "example": "Où est le tunnel?",
+      "exampleTranslation": "Where is the tunnels?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-1798c7",
+      "french": "tres",
+      "english": "Very / beautiful",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f0d787",
+      "french": "beth",
+      "english": "Heiser / Jigger",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f2ceea",
+      "french": "nina",
+      "english": "niña / Wheaton",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-884354",
+      "french": "brad",
+      "english": "Ames / Language",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-dc6dbf",
+      "french": "œufs",
+      "english": "eggs / Eggs",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-701fb9",
+      "french": "marshall",
+      "english": "marshal / Marshal",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-117735",
+      "french": "francisco",
+      "english": "Closet / Mah",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-a0c391",
+      "french": "guide",
+      "english": "guidebook / guides",
+      "example": "Il y a un guide ici.",
+      "exampleTranslation": "There's a guidebook here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-561eb2",
+      "french": "noble",
+      "english": "nobleman / noblest",
+      "example": "C'est assez noble.",
+      "exampleTranslation": "It's quite nobleman.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-298de5",
+      "french": "lou",
+      "english": "lu / Lu",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-962b2d",
+      "french": "teddy",
+      "english": "Faulkner",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-c180aa",
+      "french": "relax",
+      "english": "relaxed / chill",
+      "example": "C'est trop relax.",
+      "exampleTranslation": "It's too relaxed.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-ef3e30",
+      "french": "option",
+      "english": "optional / options",
+      "example": "Il y a une option ici.",
+      "exampleTranslation": "There's a optional here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-979b93",
+      "french": "communication",
+      "english": "communications / Communications",
+      "example": "C'est une bonne communication.",
+      "exampleTranslation": "It's a good communications.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-e40c1e",
+      "french": "floride",
+      "english": "Florida / Keys",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-97b565",
+      "french": "habitants",
+      "english": "inhabitants / residents",
+      "example": "Le habitants est important.",
+      "exampleTranslation": "The inhabitants is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-e1e1de",
+      "french": "diner",
+      "english": "Dinner / supper",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-1c21d9",
+      "french": "micro",
+      "english": "microphone / mic",
+      "example": "Le micro est important.",
+      "exampleTranslation": "The microphone is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-1e21af",
+      "french": "casey",
+      "english": "Stengel / Nolan",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-536125",
+      "french": "sœurs",
+      "english": "Sisters / Charmed",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f97c5d",
+      "french": "one",
+      "english": "fade / number",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-5bd6e1",
+      "french": "evidemment",
+      "english": "obviously / Obviously",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-86318e",
+      "french": "ali",
+      "english": "Privat",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-6819d5",
+      "french": "tradition",
+      "english": "traditions",
+      "example": "Où est la tradition?",
+      "exampleTranslation": "Where is the traditions?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f9ef1e",
+      "french": "quinn",
+      "english": "Argh / boning",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-727b79",
+      "french": "accent",
+      "english": "accents / emphasis",
+      "example": "Où est le accent?",
+      "exampleTranslation": "Where is the accents?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b64689",
+      "french": "coma",
+      "english": "comatose / induced",
+      "example": "Je cherche le coma.",
+      "exampleTranslation": "I'm looking for the comatose.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-3aa49e",
+      "french": "blake",
+      "english": "Jamie",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-300305",
+      "french": "martha",
+      "english": "Marta / movement",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-6b42d0",
+      "french": "lion",
+      "english": "lions",
+      "example": "C'est un bon lion.",
+      "exampleTranslation": "It's a good lions.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-2c61eb",
+      "french": "can",
+      "english": "miles / beat",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b692ed",
+      "french": "ellen",
+      "english": "Borden / Coulter",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f40a32",
+      "french": "sacrifice",
+      "english": "sacrifices",
+      "example": "Où est le sacrifice?",
+      "exampleTranslation": "Where is the sacrifices?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-049807",
+      "french": "interview",
+      "english": "interviews / exclusive",
+      "example": "J'ai besoin d'une interview.",
+      "exampleTranslation": "I need a interviews.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-8b61c1",
+      "french": "clown",
+      "english": "clowning",
+      "example": "C'est un bon clown.",
+      "exampleTranslation": "It's a good clowning.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-0ade91",
+      "french": "hitler",
+      "english": "Thyssen / Freidank",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-5d9912",
+      "french": "jungle",
+      "english": "jungles",
+      "example": "Il y a une jungle ici.",
+      "exampleTranslation": "There's a jungles here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d6858a",
+      "french": "complice",
+      "english": "accomplice / accessory",
+      "example": "Je trouve ça complice.",
+      "exampleTranslation": "I find it accomplice.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-c44485",
+      "french": "leader",
+      "english": "leadership",
+      "example": "Il y a un leader ici.",
+      "exampleTranslation": "There's a leadership here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4d2be3",
+      "french": "surement",
+      "english": "Surely / surely",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f8d307",
+      "french": "quart",
+      "english": "quarter / Quarter",
+      "example": "J'ai besoin d'un quart.",
+      "exampleTranslation": "I need a quarter.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-a39401",
+      "french": "flash",
+      "english": "flashes",
+      "example": "Où est le flash?",
+      "exampleTranslation": "Where is the flashes?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-723e14",
+      "french": "christine",
+      "english": "adventures / Garron",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-9f2741",
+      "french": "green",
+      "english": "greens / tee",
+      "example": "C'est un bon green.",
+      "exampleTranslation": "It's a good greens.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-1b7a15",
+      "french": "espagne",
+      "english": "Spain / Tipaldi",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-0a840e",
+      "french": "stone",
+      "english": "stoned / rolling",
+      "example": "C'est assez stone.",
+      "exampleTranslation": "It's quite stoned.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-44b2e6",
+      "french": "admire",
+      "english": "admires / admiring",
+      "example": "Il faut admire.",
+      "exampleTranslation": "You have to admires.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-42552b",
+      "french": "exception",
+      "english": "exceptions / Except",
+      "example": "La exception fonctionne bien.",
+      "exampleTranslation": "The exceptions works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4651d8",
+      "french": "allison",
+      "english": "Trent / Crazy",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d0ab7f",
+      "french": "francis",
+      "english": "Bodmor / Gütter",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-73d94c",
+      "french": "barney",
+      "english": "imper / moola",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-7e0d7f",
+      "french": "ann",
+      "english": "coughs / Between",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4a2028",
+      "french": "what",
+      "english": "knows / matter",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-23a58b",
+      "french": "with",
+      "english": "filled / bang",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-7b334b",
+      "french": "transport",
+      "english": "transportation",
+      "example": "J'ai besoin d'un transport.",
+      "exampleTranslation": "I need a transportation.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b71207",
+      "french": "huh",
+      "english": "Uh-huh",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-0f6cdb",
+      "french": "basket",
+      "english": "basketball / Basketball",
+      "example": "Où est le basket?",
+      "exampleTranslation": "Where is the basketball?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-aae663",
+      "french": "little",
+      "english": "maids / Shout",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-af9dc3",
+      "french": "know",
+      "english": "proof / telling",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f16289",
+      "french": "candidat",
+      "english": "candidate / nominee",
+      "example": "Il y a un candidat ici.",
+      "exampleTranslation": "There's a candidate here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-e6e965",
+      "french": "lesquelles",
+      "english": "ones / reason",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-03058c",
+      "french": "léo",
+      "english": "Leo / sidekick",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-18b43c",
+      "french": "sms",
+      "english": "texts / texting",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-80ee7e",
+      "french": "warren",
+      "english": "Gina / Marty",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-cd12ea",
+      "french": "auquel",
+      "english": "playing / thinking",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-07cc69",
+      "french": "time",
+      "english": "prime / Every",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-9df22f",
+      "french": "auto",
+      "english": "automobile / drive",
+      "example": "J'ai besoin d'un auto.",
+      "exampleTranslation": "I need a automobile.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-9e925e",
+      "french": "this",
+      "english": "road / city",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b2693d",
+      "french": "maya",
+      "english": "Mayan / 2012",
+      "example": "C'est vraiment maya.",
+      "exampleTranslation": "It's really mayan.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-62c75c",
+      "french": "compromis",
+      "english": "compromise / compromised",
+      "example": "Tu peux compromis?",
+      "exampleTranslation": "Can you compromise?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-12de3a",
+      "french": "come",
+      "english": "wishes / thousand",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-8134b8",
+      "french": "just",
+      "english": "proof / shot",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-766f00",
+      "french": "brooklyn",
+      "english": "yo",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f47636",
+      "french": "karl",
+      "english": "Bodmor / Gütter",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-0d979d",
+      "french": "connaitre",
+      "english": "knowing / known",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-8c4291",
+      "french": "look",
+      "english": "looks / looking",
+      "example": "Je cherche le look.",
+      "exampleTranslation": "I'm looking for the looks.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-9a4b6f",
+      "french": "may",
+      "english": "fourteen / coffee",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-46fa97",
+      "french": "elliot",
+      "english": "yardmaster",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-fd1b1a",
+      "french": "massage",
+      "english": "massages",
+      "example": "Le massage fonctionne bien.",
+      "exampleTranslation": "The massages works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f6182f",
+      "french": "young",
+      "english": "grieve / Things",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-3fcc08",
+      "french": "juliette",
+      "english": "juliet / JuIiet",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-0f115f",
+      "french": "lesquels",
+      "english": "whom / ones",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-cd8e79",
+      "french": "chase",
+      "english": "Victoria / lyle",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-1a78f5",
+      "french": "deal",
+      "english": "dealing / drug",
+      "example": "C'est un bon deal.",
+      "exampleTranslation": "It's a good dealing.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4964f8",
+      "french": "willie",
+      "english": "Stark / corruption",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4102e8",
+      "french": "holmes",
+      "english": "Sherlock / fancier",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-2abb29",
+      "french": "vomi",
+      "english": "vomit / puke",
+      "example": "J'ai trouvé un vomi.",
+      "exampleTranslation": "I found a vomit.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-48d621",
+      "french": "blue",
+      "english": "carved / a-a-a",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-73a6a3",
+      "french": "kirk",
+      "english": "Jamie / Hatch",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-29b068",
+      "french": "affection",
+      "english": "affections / needy",
+      "example": "La affection fonctionne bien.",
+      "exampleTranslation": "The affections works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f2b798",
+      "french": "times",
+      "english": "forgotten",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4a1a27",
+      "french": "got",
+      "english": "wonderful / beat",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-8cb554",
+      "french": "profit",
+      "english": "profits / benefit",
+      "example": "J'ai trouvé un profit.",
+      "exampleTranslation": "I found a profits.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-99fa30",
+      "french": "von",
+      "english": "Fräulein",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b5eda0",
+      "french": "get",
+      "english": "floor / ya",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-be1ab1",
+      "french": "like",
+      "english": "moves / feels",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-70ede6",
+      "french": "photographe",
+      "english": "photographer / photograph",
+      "example": "Le photographe est important.",
+      "exampleTranslation": "The photographer is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-122fcc",
+      "french": "seattle",
+      "english": "Sleepless / Seattie",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-35e244",
+      "french": "steak",
+      "english": "steaks",
+      "example": "Il y a un steak ici.",
+      "exampleTranslation": "There's a steaks here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-8c8173",
+      "french": "faîtes",
+      "english": "making / hurt",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-15d700",
+      "french": "international",
+      "english": "internationally",
+      "example": "C'est vraiment international.",
+      "exampleTranslation": "It's really internationally.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-607bd9",
+      "french": "kurt",
+      "english": "Gestapo / Penfield",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b48538",
+      "french": "assassinat",
+      "english": "assassination / Kennedy",
+      "example": "J'ai trouvé un assassinat.",
+      "exampleTranslation": "I found a assassination.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b067b3",
+      "french": "lex",
+      "english": "publica / mentis",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-bf0c79",
+      "french": "apres",
+      "english": "After / later",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b669f3",
+      "french": "conclusion",
+      "english": "conclusions / closing",
+      "example": "Où est la conclusion?",
+      "exampleTranslation": "Where is the conclusions?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-0d343c",
+      "french": "donald",
+      "english": "Baía",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-5893f8",
+      "french": "puni",
+      "english": "punished / grounded",
+      "example": "Je trouve ça puni.",
+      "exampleTranslation": "I find it punished.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-91c0f7",
+      "french": "pam",
+      "english": "pum / hup",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-97bc59",
+      "french": "now",
+      "english": "grieve / boss",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b83a88",
+      "french": "mail",
+      "english": "email / e-mail",
+      "example": "Il y a un mail ici.",
+      "exampleTranslation": "There's a email here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-719352",
+      "french": "beach",
+      "english": "volleyball / Palm",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-8a33c3",
+      "french": "confus",
+      "english": "confused / confusing",
+      "example": "Ce n'est pas confus.",
+      "exampleTranslation": "It's not confused.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d3d35b",
+      "french": "inspiration",
+      "english": "inspirational",
+      "example": "La inspiration est importante.",
+      "exampleTranslation": "The inspirational is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-de83e9",
+      "french": "circuit",
+      "english": "circuits / loop",
+      "example": "Où est le circuit?",
+      "exampleTranslation": "Where is the circuits?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-e9927d",
+      "french": "buck",
+      "english": "Pitcher / hunter",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-880cbc",
+      "french": "carmen",
+      "english": "est / Stephanie",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d077f2",
+      "french": "cat",
+      "english": "Cookie / mouse",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-a16762",
+      "french": "cocktail",
+      "english": "cocktails",
+      "example": "Il y a un cocktail ici.",
+      "exampleTranslation": "There's a cocktails here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-3c68cb",
+      "french": "road",
+      "english": "rocky / Riding",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-a09e44",
+      "french": "melle",
+      "english": "Bowman / IsabeI",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-356042",
+      "french": "amateur",
+      "english": "amateurish",
+      "example": "Je trouve ça amateur.",
+      "exampleTranslation": "I find it amateurish.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b18ea4",
+      "french": "jen",
+      "english": "booby / Im",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-56ab24",
+      "french": "happy",
+      "english": "ending / endings",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-7d7930",
+      "french": "world",
+      "english": "Riding / mad",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-5102ec",
+      "french": "mia",
+      "english": "Mamma / cara",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-597126",
+      "french": "gene",
+      "english": "embarrassment / bothers",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-df491a",
+      "french": "when",
+      "english": "saints / marching",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-92d06f",
+      "french": "guy",
+      "english": "plow / Plow",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-a14c95",
+      "french": "accompli",
+      "english": "accomplished / achieved",
+      "example": "C'est assez accompli.",
+      "exampleTranslation": "It's quite accomplished.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f04dd5",
+      "french": "harrison",
+      "english": "narrator / SYSTEM",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-7a6172",
+      "french": "kira",
+      "english": "restoration / aiming",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-cb59f8",
+      "french": "aprés",
+      "english": "later / after",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-bd4208",
+      "french": "institut",
+      "english": "institute / Institute",
+      "example": "Le institut fonctionne bien.",
+      "exampleTranslation": "The institute works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-153c85",
+      "french": "connie",
+      "english": "Rowland / irritable",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-0eda24",
+      "french": "zombie",
+      "english": "zombies",
+      "example": "Le zombie est important.",
+      "exampleTranslation": "The zombies is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-695bf6",
+      "french": "transmission",
+      "english": "transmissions / transmitting",
+      "example": "La transmission est importante.",
+      "exampleTranslation": "The transmissions is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-3ac75a",
+      "french": "drake",
+      "english": "Zachary / 1927",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b9c2e2",
+      "french": "pere",
+      "english": "daddy / Father",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-1df75c",
+      "french": "pére",
+      "english": "daddy / Father",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-0a89c1",
+      "french": "poli",
+      "english": "polite / polished",
+      "example": "C'est assez poli.",
+      "exampleTranslation": "It's quite polite.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-628b7d",
+      "french": "day",
+      "english": "tee / dum",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-755f85",
+      "french": "good",
+      "english": "grieve / jolly",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-7d75ba",
+      "french": "individu",
+      "english": "individual / individuals",
+      "example": "Où est le individu?",
+      "exampleTranslation": "Where is the individual?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-8ac709",
+      "french": "œuf",
+      "english": "egg / Egg",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-46f4b5",
+      "french": "tit",
+      "english": "Sebastian / Li",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-dcc56d",
+      "french": "vagin",
+      "english": "vagina / penis",
+      "example": "C'est un bon vagin.",
+      "exampleTranslation": "It's a good vagina.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-69364a",
+      "french": "certificat",
+      "english": "certificates / certificate",
+      "example": "C'est un bon certificat.",
+      "exampleTranslation": "It's a good certificates.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-273910",
+      "french": "alien",
+      "english": "aliens / technology",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-53d670",
+      "french": "who",
+      "english": "witness / pissed",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-892bde",
+      "french": "cœurs",
+      "english": "hearts / Hearts",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-eeafbf",
+      "french": "mama",
+      "english": "shallow",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-ebd556",
+      "french": "sun",
+      "english": "shines / shining",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-eabe04",
+      "french": "regret",
+      "english": "regrets",
+      "example": "Il y a un regret ici.",
+      "exampleTranslation": "There's a regrets here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-106a6c",
+      "french": "home",
+      "english": "homer / trailer",
+      "example": "Je cherche le home.",
+      "exampleTranslation": "I'm looking for the homer.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-cd1cca",
+      "french": "vœux",
+      "english": "vows / wishes",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-6dca4f",
+      "french": "inspire",
+      "english": "inspires / inspiring",
+      "example": "Il est important de inspire.",
+      "exampleTranslation": "It's important to inspires.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-6cb075",
+      "french": "ambition",
+      "english": "ambitions",
+      "example": "La ambition est importante.",
+      "exampleTranslation": "The ambitions is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-a77b35",
+      "french": "was",
+      "english": "witness / dense",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-967d18",
+      "french": "revoilà",
+      "english": "Back / Welcome",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-265a96",
+      "french": "déja",
+      "english": "Have / yet",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-7c4f29",
+      "french": "right",
+      "english": "Minna / 34",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-44c07e",
+      "french": "vœu",
+      "english": "vow / wished",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-e944d1",
+      "french": "kansas",
+      "english": "Moonlight / Weehawken",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d0cc56",
+      "french": "arrete",
+      "english": "stopping / stops",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-e67e20",
+      "french": "aspect",
+      "english": "aspects / appearance",
+      "example": "Je cherche le aspect.",
+      "exampleTranslation": "I'm looking for the aspects.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-ca1cd3",
+      "french": "score",
+      "english": "scores / scored",
+      "example": "C'est un bon score.",
+      "exampleTranslation": "It's a good scores.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-aa09f2",
+      "french": "attache",
+      "english": "attaches / attached",
+      "example": "J'ai besoin d'une attache.",
+      "exampleTranslation": "I need a attaches.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-3145c2",
+      "french": "violation",
+      "english": "violations / violating",
+      "example": "C'est une bonne violation.",
+      "exampleTranslation": "It's a good violations.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-e919c4",
+      "french": "hotel",
+      "english": "Exchange / Free",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-430819",
+      "french": "concentration",
+      "english": "concentrations",
+      "example": "La concentration fonctionne bien.",
+      "exampleTranslation": "The concentrations works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-1e8e42",
+      "french": "see",
+      "english": "miles / blood",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-674768",
+      "french": "lci",
+      "english": "-Here / Janeway",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-32d0f9",
+      "french": "aliens",
+      "english": "alien",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-3bfea1",
+      "french": "gonna",
+      "english": "wonderful / anyway",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-ec3781",
+      "french": "episode",
+      "english": "---- / Ptolemy",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-e7823a",
+      "french": "chandler",
+      "english": "plowed / Phili",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-7611d3",
+      "french": "balcon",
+      "english": "balcony / onto",
+      "example": "J'ai trouvé un balcon.",
+      "exampleTranslation": "I found a balcony.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4341df",
+      "french": "vera",
+      "english": "enlightened / Dear",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-14f1f9",
+      "french": "via",
+      "english": "satellite",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-14d893",
+      "french": "altitude",
+      "english": "altitudes / high-altitude",
+      "example": "J'ai trouvé une altitude.",
+      "exampleTranslation": "I found a altitudes.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-01b4aa",
+      "french": "gabrielle",
+      "english": "Colette / free",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-50d299",
+      "french": "shakespeare",
+      "english": "Macbeth / crucify",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-8bb75b",
+      "french": "claude",
+      "english": "-Claude / Provided",
+      "example": "Il y a un claude ici.",
+      "exampleTranslation": "There's a -claude here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-93a04b",
+      "french": "night",
+      "english": "Fate / Creature",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-dd2214",
+      "french": "alexander",
+      "english": "manhattan / cocktail",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b14f39",
+      "french": "abus",
+      "english": "abuse / abuses",
+      "example": "Le abus est important.",
+      "exampleTranslation": "The abuse is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-431bc8",
+      "french": "humble",
+      "english": "humbled / lowly",
+      "example": "Ce n'est pas humble.",
+      "exampleTranslation": "It's not humbled.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-1a5df9",
+      "french": "ring",
+      "english": "ringside",
+      "example": "Le ring fonctionne bien.",
+      "exampleTranslation": "The ringside works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f66c88",
+      "french": "nolan",
+      "english": "Casey / McLean",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-3c1df3",
+      "french": "alec",
+      "english": "Cancel",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-eb2231",
+      "french": "recours",
+      "english": "recourse / resort",
+      "example": "Je veux recours.",
+      "exampleTranslation": "I want to recourse.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-78056e",
+      "french": "bonus",
+      "english": "bonuses",
+      "example": "Où est le bonus?",
+      "exampleTranslation": "Where is the bonuses?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d52389",
+      "french": "ete",
+      "english": "summer / killed",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-e155e1",
+      "french": "life",
+      "english": "Gotta / living",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-5ce400",
+      "french": "refus",
+      "english": "refusal / rejection",
+      "example": "Le refus fonctionne bien.",
+      "exampleTranslation": "The refusal works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-619f3a",
+      "french": "suggestion",
+      "english": "suggestions / suggesting",
+      "example": "Je cherche la suggestion.",
+      "exampleTranslation": "I'm looking for the suggestions.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-c83b72",
+      "french": "way",
+      "english": "felt / born",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-15e92e",
+      "french": "ecoutes",
+      "english": "wiretapping / listening",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d2bcc2",
+      "french": "del",
+      "english": "Sol",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-8d31ea",
+      "french": "etais",
+      "english": "weren / young",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-a3186a",
+      "french": "want",
+      "english": "500 / free",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d850f0",
+      "french": "there",
+      "english": "names / round",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-ae4632",
+      "french": "stewart",
+      "english": "steward / attendant",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-203d0c",
+      "french": "cody",
+      "english": "strategy / Karen",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d2e30e",
+      "french": "eglise",
+      "english": "church / Church",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-814d06",
+      "french": "cyrus",
+      "english": "Fanny / investor",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4ca65a",
+      "french": "express",
+      "english": "Expressway",
+      "example": "C'est trop express.",
+      "exampleTranslation": "It's too expressway.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-2bb3d8",
+      "french": "they",
+      "english": "proof / ##",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-a6105c",
+      "french": "yes",
+      "english": "witness / yes.",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-6f3768",
+      "french": "mére",
+      "english": "mum / Mother",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-6b1628",
+      "french": "summer",
+      "english": "Brings / springtime",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4a6b12",
+      "french": "entrainement",
+      "english": "training / workout",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-17a6a7",
+      "french": "bœuf",
+      "english": "beef / ox",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-8884e9",
+      "french": "noel",
+      "english": "claus / christmas",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-3f8e09",
+      "french": "mere",
+      "english": "mum / Mother",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-06d80e",
+      "french": "dog",
+      "english": "Hot / hotdog",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f4d4ba",
+      "french": "kay",
+      "english": "Jigger / Yippee",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d0c77a",
+      "french": "três",
+      "english": "Very / beautiful",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-dee484",
+      "french": "valentin",
+      "english": "valentine / Looks",
+      "example": "Le valentin fonctionne bien.",
+      "exampleTranslation": "The valentine works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4d767a",
+      "french": "vaccin",
+      "english": "vaccine / tetanus",
+      "example": "Le vaccin fonctionne bien.",
+      "exampleTranslation": "The vaccine works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-44c6c3",
+      "french": "mini",
+      "english": "miniature / fridge",
+      "example": "Ce n'est pas mini.",
+      "exampleTranslation": "It's not miniature.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d9eaab",
+      "french": "mercedes",
+      "english": "Coloured / ATTENDANT",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-5ce639",
+      "french": "parano",
+      "english": "paranoid / paranoia",
+      "example": "C'est vraiment parano.",
+      "exampleTranslation": "It's really paranoid.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-407e3b",
+      "french": "horizon",
+      "english": "horizons / skyline",
+      "example": "Où est le horizon?",
+      "exampleTranslation": "Where is the horizons?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-ecd3d3",
+      "french": "stacy",
+      "english": "Phyllis / recognizing",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-1bec52",
+      "french": "doris",
+      "english": "dory / dories",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-469bba",
+      "french": "back",
+      "english": "quarterback / tomahawk",
+      "example": "Le back fonctionne bien.",
+      "exampleTranslation": "The quarterback works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-6c9228",
+      "french": "here",
+      "english": "ni / boom",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f0c307",
+      "french": "préfèrerais",
+      "english": "prefer / Would",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-72517b",
+      "french": "trad",
+      "english": "corrected / sync",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-3355d9",
+      "french": "dance",
+      "english": "lap / pole",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4ca4f4",
+      "french": "weekend",
+      "english": "weekends / week",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-2d86bd",
+      "french": "wall",
+      "english": "#We / wail",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-484e43",
+      "french": "puisqu",
+      "english": "since / which",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-6d4db5",
+      "french": "moon",
+      "english": "brighter / sees",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-5641b1",
+      "french": "fiction",
+      "english": "fictional",
+      "example": "C'est une bonne fiction.",
+      "exampleTranslation": "It's a good fictional.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-8d966b",
+      "french": "high",
+      "english": "tech",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-379683",
+      "french": "pearl",
+      "english": "Harbor",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d2fc17",
+      "french": "men",
+      "english": "manly",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-42b901",
+      "french": "post",
+      "english": "postmortem / post-mortem",
+      "example": "Je comprends post.",
+      "exampleTranslation": "I understand postmortem.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d0ec8c",
+      "french": "luther",
+      "english": "tighten / Simone",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4b2fb6",
+      "french": "isabel",
+      "english": "-Nice",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-30bb01",
+      "french": "ava",
+      "english": "eaten / red",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d98a07",
+      "french": "from",
+      "english": "maids / Three",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-1a912c",
+      "french": "baxter",
+      "english": "persuaded / SERVE",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-7c994c",
+      "french": "american",
+      "english": "Express / Promises",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-1f900e",
+      "french": "infini",
+      "english": "infinity / infinite",
+      "example": "C'est trop infini.",
+      "exampleTranslation": "It's too infinity.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-099daf",
+      "french": "make",
+      "english": "takes / em",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-330727",
+      "french": "nœud",
+      "english": "knot / bow",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-7d6543",
+      "french": "carlo",
+      "english": "tenor / syndicate",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-823fec",
+      "french": "patricia",
+      "english": "McLean / Nolan",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-7b63d1",
+      "french": "won",
+      "english": "ton / bow",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-421493",
+      "french": "jai",
+      "english": "spent / met",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-600d6a",
+      "french": "take",
+      "english": "dat / step",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-63ce5d",
+      "french": "visa",
+      "english": "visas",
+      "example": "Je cherche le visa.",
+      "exampleTranslation": "I'm looking for the visas.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-7794fc",
+      "french": "sal",
+      "english": "bas / bi",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-8bcb02",
+      "french": "œuvres",
+      "english": "oeuvres / hors",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-db88a0",
+      "french": "how",
+      "english": "unexpected / inhibitions",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-5b1c3d",
+      "french": "climat",
+      "english": "climate / Climate",
+      "example": "Le climat fonctionne bien.",
+      "exampleTranslation": "The climate works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-e7e9ec",
+      "french": "bella",
+      "english": "Ciao",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-a53ff6",
+      "french": "say",
+      "english": "good-bye / swell",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-c098cd",
+      "french": "woody",
+      "english": "Woods / Governments",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-2db313",
+      "french": "tete",
+      "english": "headache / heads",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-318993",
+      "french": "heart",
+      "english": "beats / breaking",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-7f6412",
+      "french": "martini",
+      "english": "martinis",
+      "example": "Je cherche le martini.",
+      "exampleTranslation": "I'm looking for the martinis.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d02c4c",
+      "french": "zero",
+      "english": "earn",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-80973d",
+      "french": "exclu",
+      "english": "excluded / ruled",
+      "example": "C'est assez exclu.",
+      "exampleTranslation": "It's quite excluded.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f58561",
+      "french": "herr",
+      "english": "Müller / Attend",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d11332",
+      "french": "joshua",
+      "english": "Farrelly",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-c7561d",
+      "french": "never",
+      "english": "felt / meant",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-149603",
+      "french": "old",
+      "english": "praise / among",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-96401f",
+      "french": "gibson",
+      "english": "Granddad / neat",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-2c065a",
+      "french": "trainer",
+      "english": "drag / hanging",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-030e39",
+      "french": "drone",
+      "english": "drones / strike",
+      "example": "Où est le drone?",
+      "exampleTranslation": "Where is the drones?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-ef4122",
+      "french": "contribution",
+      "english": "contributions / contribute",
+      "example": "La contribution fonctionne bien.",
+      "exampleTranslation": "The contributions works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-0c087f",
+      "french": "distraction",
+      "english": "distractions / diversion",
+      "example": "Il y a une distraction ici.",
+      "exampleTranslation": "There's a distractions here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-31c13f",
+      "french": "design",
+      "english": "designs",
+      "example": "Le design est important.",
+      "exampleTranslation": "The designs is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-9eb0d0",
+      "french": "she",
+      "english": "man-eater / wants",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-3457d4",
+      "french": "deja",
+      "english": "Have / already",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-1e3057",
+      "french": "transition",
+      "english": "transitional / transitioning",
+      "example": "Je cherche la transition.",
+      "exampleTranslation": "I'm looking for the transitional.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-ed2539",
+      "french": "madrid",
+      "english": "Gütter / EVE",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-a65b9e",
+      "french": "grèce",
+      "english": "Greece / spotters",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b92f73",
+      "french": "maitre",
+      "english": "master / Petty",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-295e4d",
+      "french": "probleme",
+      "english": "issue / problems",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-c3ce84",
+      "french": "hawaï",
+      "english": "poi / Hawaiian",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-6b34d7",
+      "french": "scout",
+      "english": "Scouts",
+      "example": "Ce n'est pas scout.",
+      "exampleTranslation": "It's not scouts.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-111ff7",
+      "french": "etje",
+      "english": "give / look",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f7d701",
+      "french": "hopital",
+      "english": "Hospital / hospital",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-b0bbb2",
+      "french": "abandon",
+      "english": "abandonment / abort",
+      "example": "C'est un bon abandon.",
+      "exampleTranslation": "It's a good abandonment.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-2f98b6",
+      "french": "envoye",
+      "english": "mon / sends",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-3b759a",
+      "french": "over",
+      "english": "Game / bonny",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-a82fd9",
+      "french": "dark",
+      "english": "web / Web",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-c2477f",
+      "french": "cha",
+      "english": "Samba",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4f09da",
+      "french": "short",
+      "english": "shorts / trunks",
+      "example": "C'est un bon short.",
+      "exampleTranslation": "It's a good shorts.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-ada15b",
+      "french": "sugar",
+      "english": "Pour",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-958153",
+      "french": "general",
+      "english": "brigadier / Houston",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-380891",
+      "french": "gerald",
+      "english": "whooping / cough",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-d725f9",
+      "french": "pologne",
+      "english": "Poland / pretences",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-e40862",
+      "french": "obscur",
+      "english": "obscure / Dark",
+      "example": "Ce n'est pas obscur.",
+      "exampleTranslation": "It's not obscure.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-e7f169",
+      "french": "franz",
+      "english": "Liszt / Played",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-fd9160",
+      "french": "navigation",
+      "english": "navigational / shipping",
+      "example": "La navigation est importante.",
+      "exampleTranslation": "The navigational is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-bb9735",
+      "french": "cho",
+      "english": "Nakanishi / cha",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-f746e8",
+      "french": "volcan",
+      "english": "volcano / erupt",
+      "example": "J'ai besoin d'un volcan.",
+      "exampleTranslation": "I need a volcano.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-e3d8d4",
+      "french": "vance",
+      "english": "oompah / Step",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-ac5352",
+      "french": "chimio",
+      "english": "chemo / radiation",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-8a71b5",
+      "french": "parceque",
+      "english": ".. / cause",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-c5a5ba",
+      "french": "complétement",
+      "english": "fully / entirely",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-03dc2c",
+      "french": "embarras",
+      "english": "embarrassment / embarrass",
+      "example": "J'ai besoin d'un embarras.",
+      "exampleTranslation": "I need a embarrassment.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-cbc815",
+      "french": "nevada",
+      "english": "mandatory / minor",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-05339f",
+      "french": "cest",
+      "english": "its / guess",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-20cc39",
+      "french": "serve",
+      "english": "served / example",
+      "example": "C'est trop serve.",
+      "exampleTranslation": "It's too served.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-53bb88",
+      "french": "encontre",
+      "english": "charges / purpose",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-24c10b",
+      "french": "ling",
+      "english": "rumor",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-a9c0e7",
+      "french": "etant",
+      "english": "considering / honest",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-fd2705",
+      "french": "sentimental",
+      "english": "sentimentalist / corny",
+      "example": "C'est vraiment sentimental.",
+      "exampleTranslation": "It's really sentimentalist.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-4599ff",
+      "french": "auxquelles",
+      "english": "asking / care",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-86ab2d",
+      "french": "exil",
+      "english": "exile / exiled",
+      "example": "J'ai trouvé un exil.",
+      "exampleTranslation": "I found a exile.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-advanced.json",
+      "id": "g-c02763",
+      "french": "julio",
+      "english": "Titia / Senhor",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-957c44",
+      "french": "voilà",
+      "english": "Ah / goes",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-a08a11",
+      "french": "voici",
+      "english": "Detective / Agent",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-6057f1",
+      "french": "hey",
+      "english": "Whoa / whoa",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-48818f",
+      "french": "important",
+      "english": "importantly / matters",
+      "example": "C'est vraiment important.",
+      "exampleTranslation": "It's really importantly.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-5fc251",
+      "french": "plan",
+      "english": "plans",
+      "example": "C'est vraiment plan.",
+      "exampleTranslation": "It's really plans.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-b6f524",
+      "french": "dès",
+      "english": "minute / moment",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-5ae0c1",
+      "french": "photo",
+      "english": "photograph / picture",
+      "example": "C'est une bonne photo.",
+      "exampleTranslation": "It's a good photograph.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-8fc42c",
+      "french": "the",
+      "english": "sky / sun",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-60e608",
+      "french": "cœur",
+      "english": "sweetheart / hearts",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-b1f4f9",
+      "french": "cool",
+      "english": "cooler",
+      "example": "C'est trop cool.",
+      "exampleTranslation": "It's too cooler.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-8dbdda",
+      "french": "simple",
+      "english": "simpler / mere",
+      "example": "C'est vraiment simple.",
+      "exampleTranslation": "It's really simpler.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-4ff9fc",
+      "french": "jack",
+      "english": "blackjack / Blackjack",
+      "example": "Où est le jack?",
+      "exampleTranslation": "Where is the blackjack?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-d5ca32",
+      "french": "face",
+      "english": "face-to-face / facing",
+      "example": "Où est la face?",
+      "exampleTranslation": "Where is the face-to-face?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-97fabd",
+      "french": "plait",
+      "english": "Could / Can",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-62bba6",
+      "french": "ecoute",
+      "english": "listened / listening",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-332532",
+      "french": "sam",
+      "english": "Del / Chandler",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-7aa28e",
+      "french": "continue",
+      "english": "continues / keeps",
+      "example": "C'est vraiment continue.",
+      "exampleTranslation": "It's really continues.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-7642d7",
+      "french": "promis",
+      "english": "promised / promise",
+      "example": "Il faut promis.",
+      "exampleTranslation": "You have to promised.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-0073ef",
+      "french": "aurai",
+      "english": "soon / won",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-c7d0b3",
+      "french": "sœur",
+      "english": "Sister / sister",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-df8fed",
+      "french": "okay",
+      "english": "OK / fine",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-664033",
+      "french": "hors",
+      "english": "sight / outside",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-bf779e",
+      "french": "charlie",
+      "english": "Conway",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-639bae",
+      "french": "you",
+      "english": "¶¶ / Do",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-b0a95e",
+      "french": "selon",
+      "english": "depending / according",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-243dc9",
+      "french": "laquelle",
+      "english": "Which / which",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-172522",
+      "french": "david",
+      "english": "Marthe",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-b136ee",
+      "french": "danger",
+      "english": "dangerous / risk",
+      "example": "J'ai besoin d'un danger.",
+      "exampleTranslation": "I need a dangerous.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-8ff324",
+      "french": "joe",
+      "english": "boom / emotions",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-18126e",
+      "french": "mike",
+      "english": "Tyson",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-75dfa1",
+      "french": "touche",
+      "english": "touches / touching",
+      "example": "Où est la touche?",
+      "exampleTranslation": "Where is the touches?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-eb399b",
+      "french": "change",
+      "english": "changes / changing",
+      "example": "Le change fonctionne bien.",
+      "exampleTranslation": "The changes works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-2617c9",
+      "french": "relation",
+      "english": "relationship / sex",
+      "example": "C'est une bonne relation.",
+      "exampleTranslation": "It's a good relationship.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-9b306a",
+      "french": "george",
+      "english": "Forsythe / Blvd",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-51dc30",
+      "french": "peter",
+      "english": "Pan",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-593616",
+      "french": "base",
+      "english": "database",
+      "example": "Je cherche la base.",
+      "exampleTranslation": "I'm looking for the database.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-f94b3a",
+      "french": "lequel",
+      "english": "Which / working",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-76c1b3",
+      "french": "ecoutez",
+      "english": "dial / fellows",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-fd38e2",
+      "french": "fbi",
+      "english": "feds / F.B.I",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-4757fe",
+      "french": "position",
+      "english": "positions / location",
+      "example": "La position fonctionne bien.",
+      "exampleTranslation": "The positions works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-8f271e",
+      "french": "œil",
+      "english": "eye / Keep",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-be5d5d",
+      "french": "and",
+      "english": "Rock / roll",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-b4cc34",
+      "french": "james",
+      "english": "Der / roster",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-dda52b",
+      "french": "cour",
+      "english": "courtyard / court-martial",
+      "example": "C'est une bonne cour.",
+      "exampleTranslation": "It's a good courtyard.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-b7bee6",
+      "french": "danny",
+      "english": "Kean / Representing",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-adb002",
+      "french": "respect",
+      "english": "disrespect / Show",
+      "example": "Il y a un respect ici.",
+      "exampleTranslation": "There's a disrespect here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-182181",
+      "french": "will",
+      "english": "witness / lord",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-ddc5f5",
+      "french": "tony",
+      "english": "Smith / Hatch",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-d0d6dc",
+      "french": "futur",
+      "english": "Future / future",
+      "example": "C'est assez futur.",
+      "exampleTranslation": "It's quite future.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-b39024",
+      "french": "patient",
+      "english": "patients",
+      "example": "Je trouve ça patient.",
+      "exampleTranslation": "I find it patients.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-e8cd7d",
+      "french": "double",
+      "english": "doubles",
+      "example": "C'est assez double.",
+      "exampleTranslation": "It's quite doubles.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-0b763e",
+      "french": "parmi",
+      "english": "amongst / among",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-741f44",
+      "french": "couple",
+      "english": "couples / marriage",
+      "example": "J'ai trouvé un couple.",
+      "exampleTranslation": "I found a couples.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-beginner.json",
+      "id": "g-324a75",
+      "french": "refuse",
+      "english": "refuses / refusing",
+      "example": "Tu peux refuse?",
+      "exampleTranslation": "Can you refuses?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-0047fa",
+      "french": "londres",
+      "english": "London / Queensberry",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-de13fc",
+      "french": "miss",
+      "english": "missy / weather",
+      "example": "La miss fonctionne bien.",
+      "exampleTranslation": "The missy works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-f4eb27",
+      "french": "johnny",
+      "english": "-Send / Shorty",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-7771fb",
+      "french": "amy",
+      "english": "Zoo / rung",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-0a80d7",
+      "french": "malgré",
+      "english": "despite / spite",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-1d7c29",
+      "french": "adam",
+      "english": "Hatch / charlie",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-e7880f",
+      "french": "ange",
+      "english": "angel / Angel",
+      "example": "J'ai trouvé un ange.",
+      "exampleTranslation": "I found a angel.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-862485",
+      "french": "adn",
+      "english": "Testing / Burnett",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-545e2d",
+      "french": "etre",
+      "english": "Maybe / may",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-0ed2b4",
+      "french": "washington",
+      "english": "D.C",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-a5410e",
+      "french": "charles",
+      "english": "CONDUCT",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-e165d4",
+      "french": "france",
+      "english": "Czechoslovakia / Denmark",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-0ac95e",
+      "french": "univers",
+      "english": "universe / universes",
+      "example": "Le univers fonctionne bien.",
+      "exampleTranslation": "The universe works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-15e5c8",
+      "french": "grace",
+      "english": "Amazing",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-9f5a44",
+      "french": "san",
+      "english": "Sato / Ms",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-8e73b2",
+      "french": "rachel",
+      "english": "eng / awoke",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-24f647",
+      "french": "paradis",
+      "english": "paradise / Paradise",
+      "example": "J'ai trouvé un paradis.",
+      "exampleTranslation": "I found a paradise.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-299884",
+      "french": "eric",
+      "english": "Tim",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-300356",
+      "french": "jerry",
+      "english": "Mug / teletype",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-858d41",
+      "french": "pete",
+      "english": "Thornton / Peppi",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-a1b01e",
+      "french": "style",
+      "english": "lifestyle / type",
+      "example": "Je cherche le style.",
+      "exampleTranslation": "I'm looking for the lifestyle.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-8ffc4c",
+      "french": "mandat",
+      "english": "mandate / warrant",
+      "example": "Je cherche le mandat.",
+      "exampleTranslation": "I'm looking for the mandate.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-382355",
+      "french": "sport",
+      "english": "sports / Sports",
+      "example": "Où est le sport?",
+      "exampleTranslation": "Where is the sports?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-314469",
+      "french": "ies",
+      "english": "hurricanes / storm-riding",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-88627d",
+      "french": "talent",
+      "english": "talented / talents",
+      "example": "Il est important de talent.",
+      "exampleTranslation": "It's important to talented.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-caf973",
+      "french": "chocolat",
+      "english": "chocolate / Chocolate",
+      "example": "C'est trop chocolat.",
+      "exampleTranslation": "It's too chocolate.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-98defd",
+      "french": "site",
+      "english": "website / Web",
+      "example": "Le site fonctionne bien.",
+      "exampleTranslation": "The website works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-6384e2",
+      "french": "alice",
+      "english": "-Alice",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-d122d8",
+      "french": "miracle",
+      "english": "miracles / wonder",
+      "example": "J'ai besoin d'un miracle.",
+      "exampleTranslation": "I need a miracles.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-101894",
+      "french": "chicago",
+      "english": "Midsummer",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-918b81",
+      "french": "mine",
+      "english": "mines / coal",
+      "example": "Il y a une mine ici.",
+      "exampleTranslation": "There's a mines here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-ea768d",
+      "french": "divorce",
+      "english": "divorced",
+      "example": "Il y a un divorce ici.",
+      "exampleTranslation": "There's a divorced here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-4019a6",
+      "french": "clark",
+      "english": "Sincerely",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-a5175f",
+      "french": "hmm",
+      "english": "mmm / Mm-hmm",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-a66e44",
+      "french": "smith",
+      "english": "Tony / Hatch",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-fb4561",
+      "french": "park",
+      "english": "skate",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-1f4a96",
+      "french": "street",
+      "english": "Wall",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-94c0d5",
+      "french": "ouai",
+      "english": "Right / Ah",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-7612e8",
+      "french": "europe",
+      "english": "European / bicycles",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-1c521b",
+      "french": "concernant",
+      "english": "concerning / regarding",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-d14ffd",
+      "french": "phil",
+      "english": "rides",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-1f6fda",
+      "french": "cia",
+      "english": "Activities",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-554d7f",
+      "french": "opinion",
+      "english": "opinions / professional",
+      "example": "Il y a une opinion ici.",
+      "exampleTranslation": "There's a opinions here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-d86187",
+      "french": "big",
+      "english": "horn / bang",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-0344ad",
+      "french": "vegas",
+      "english": "Las / dice",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-ee7e47",
+      "french": "jones",
+      "english": "marshall / ticked",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-f9d900",
+      "french": "barry",
+      "english": "lou / Chad",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-9422b5",
+      "french": "etait",
+      "english": "Was / wasn",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-ceb844",
+      "french": "boss",
+      "english": "bosses",
+      "example": "Le boss est important.",
+      "exampleTranslation": "The bosses is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-910977",
+      "french": "afrique",
+      "english": "terrorising / African",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-90b8fd",
+      "french": "connait",
+      "english": "known / met",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-2a1585",
+      "french": "final",
+      "english": "finale / ultimately",
+      "example": "C'est trop final.",
+      "exampleTranslation": "It's too finale.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-009745",
+      "french": "ooh",
+      "english": "Bjorn / shh",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-9f1f78",
+      "french": "cage",
+      "english": "caged / cages",
+      "example": "Il y a une cage ici.",
+      "exampleTranslation": "There's a caged here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-1ffd9e",
+      "french": "black",
+      "english": "blackout / eyed",
+      "example": "C'est assez black.",
+      "exampleTranslation": "It's quite blackout.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-6ad0a8",
+      "french": "correspond",
+      "english": "corresponds / matches",
+      "example": "Il est important de correspond.",
+      "exampleTranslation": "It's important to corresponds.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-891f49",
+      "french": "rick",
+      "english": "Quinn",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-21582c",
+      "french": "that",
+      "english": "things / girl",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-b89292",
+      "french": "etat",
+      "english": "alert / condition",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-c6cf64",
+      "french": "golf",
+      "english": "golfing",
+      "example": "Le golf est important.",
+      "exampleTranslation": "The golfing is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-1598fb",
+      "french": "mexique",
+      "english": "mexico / copping",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-9ee23c",
+      "french": "profil",
+      "english": "profile / psychological",
+      "example": "Le profil est important.",
+      "exampleTranslation": "The profile is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-d8735f",
+      "french": "foot",
+      "english": "Football / soccer",
+      "example": "C'est un bon foot.",
+      "exampleTranslation": "It's a good football.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-bc6afb",
+      "french": "œuvre",
+      "english": "masterpiece / labor",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-fc6b46",
+      "french": "moto",
+      "english": "motorcycle / bike",
+      "example": "Où est la moto?",
+      "exampleTranslation": "Where is the motorcycle?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-a181a6",
+      "french": "all",
+      "english": "alone / around",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-35393c",
+      "french": "poison",
+      "english": "poisonous",
+      "example": "Je cherche le poison.",
+      "exampleTranslation": "I'm looking for the poisonous.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-62cc0b",
+      "french": "your",
+      "english": "body / soul",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-1c138f",
+      "french": "jamie",
+      "english": "Kirk / Hatch",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-4af090",
+      "french": "elizabeth",
+      "english": "excuses",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-f8f9a6",
+      "french": "invite",
+      "english": "invites / inviting",
+      "example": "Je cherche la invite.",
+      "exampleTranslation": "I'm looking for the invites.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-6ff47a",
+      "french": "brown",
+      "english": "cow / patiently",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-363887",
+      "french": "angela",
+      "english": "ÂngeIa / Pinto",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-0f759d",
+      "french": "leo",
+      "english": "locos / Jigger",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-9a003f",
+      "french": "imagination",
+      "english": "imaginations / figment",
+      "example": "J'ai trouvé une imagination.",
+      "exampleTranslation": "I found a imaginations.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-a037e7",
+      "french": "objection",
+      "english": "objections / overruled",
+      "example": "La objection fonctionne bien.",
+      "exampleTranslation": "The objections works well.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-4014e2",
+      "french": "magazine",
+      "english": "magazines",
+      "example": "J'ai trouvé un magazine.",
+      "exampleTranslation": "I found a magazines.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-dc599a",
+      "french": "carlos",
+      "english": "poultry / greenhouse",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-cc8627",
+      "french": "lls",
+      "english": "-They / these",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-796597",
+      "french": "moral",
+      "english": "morale / spirits",
+      "example": "Ce n'est pas moral.",
+      "exampleTranslation": "It's not morale.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-ac201f",
+      "french": "signature",
+      "english": "signatures / forged",
+      "example": "La signature est importante.",
+      "exampleTranslation": "The signatures is important.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-d18eab",
+      "french": "brave",
+      "english": "bravest / decent",
+      "example": "C'est assez brave.",
+      "exampleTranslation": "It's quite bravest.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-b9666c",
+      "french": "etes",
+      "english": "crazy / Who",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-9c4425",
+      "french": "alibi",
+      "english": "alibis / checks",
+      "example": "Où est le alibi?",
+      "exampleTranslation": "Where is the alibis?",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-1c4637",
+      "french": "davis",
+      "english": "Del / Paryas",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-f0af96",
+      "french": "miller",
+      "english": "secundus",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-f57dd2",
+      "french": "trés",
+      "english": "Very / beautiful",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-fee436",
+      "french": "miami",
+      "english": "Marooned / Retired",
+      "example": "",
+      "exampleTranslation": "",
+      "reasons": [
+        "missing_example",
+        "missing_translation"
+      ]
+    },
+    {
+      "file": "src/data/generated/words-intermediate.json",
+      "id": "g-305449",
+      "french": "instinct",
+      "english": "instincts / gut",
+      "example": "Il y a un instinct ici.",
+      "exampleTranslation": "There's a instincts here.",
+      "reasons": [
+        "translation_contains_french"
+      ]
+    }
+  ]
+}

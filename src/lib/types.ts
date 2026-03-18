@@ -66,6 +66,7 @@ export interface UserSettings {
   sessionSize: number;
   soundEnabled: boolean;
   hapticEnabled: boolean;
+  autoReveal: boolean;
 }
 
 export interface StreakData {

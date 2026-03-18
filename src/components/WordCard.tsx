@@ -118,30 +118,11 @@ export function WordCard({ card, isRevealed, onReveal }: WordCardProps) {
                 }}
               >
                 <p
-                  className="text-xl font-display font-bold mb-3"
+                  className="text-xl font-display font-bold"
                   style={{ color: "var(--primary)" }}
                 >
                   {item.english}
                 </p>
-
-                {item.example && (
-                  <div className="space-y-1">
-                    <p
-                      className="text-sm font-medium"
-                      style={{ color: "var(--text)" }}
-                    >
-                      &ldquo;{item.example}&rdquo;
-                    </p>
-                    {item.exampleTranslation && (
-                      <p
-                        className="text-sm"
-                        style={{ color: "var(--text-secondary)" }}
-                      >
-                        {item.exampleTranslation}
-                      </p>
-                    )}
-                  </div>
-                )}
 
                 {item.hint && (
                   <div

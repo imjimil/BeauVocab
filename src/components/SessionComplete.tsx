@@ -11,6 +11,7 @@ export function SessionComplete() {
   const router = useRouter();
   const { sessionWordsReviewed, streak } = useAppStore();
   const [showConfetti, setShowConfetti] = useState(false);
+  const [confettiSeed, setConfettiSeed] = useState(1);
 
   const isStreakMilestone =
     streak.currentStreak > 0 && streak.currentStreak % 5 === 0;
@@ -18,6 +19,7 @@ export function SessionComplete() {
   useEffect(() => {
     const timer = setTimeout(() => {
       setShowConfetti(true);
+      setConfettiSeed(Date.now());
       haptic("complete");
       if (isStreakMilestone) {
         playSound("streak");
@@ -25,12 +27,16 @@ export function SessionComplete() {
         playSound("complete");
       }
     }, 200);
-    return () => clearTimeout(timer);
+    const hideTimer = setTimeout(() => setShowConfetti(false), 2000);
+    return () => {
+      clearTimeout(timer);
+      clearTimeout(hideTimer);
+    };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <>
-      <Confetti show={showConfetti} />
+      <Confetti show={showConfetti} seed={confettiSeed} />
       <motion.div
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}

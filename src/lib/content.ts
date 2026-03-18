@@ -2,7 +2,7 @@ import { vocabItems } from "@/data/vocab";
 import { packs } from "@/data/packs";
 import { Pack, VocabItem, VocabMetadata } from "@/lib/types";
 
-let generatedCache: Record<string, VocabItem[]> = {};
+const generatedCache: Record<string, VocabItem[]> = {};
 let metadataCache: VocabMetadata | null = null;
 let allItemsCache: VocabItem[] | null = null;
 

@@ -68,6 +68,7 @@ export const useAppStore = create<AppState>((set, get) => ({
     sessionSize: 12,
     soundEnabled: true,
     hapticEnabled: true,
+    autoReveal: false,
   },
   streak: {
     currentStreak: 0,
@@ -171,7 +172,7 @@ export const useAppStore = create<AppState>((set, get) => ({
         sessionQueue: queue,
         sessionIndex: 0,
         isSessionActive: true,
-        isRevealed: false,
+        isRevealed: settings.autoReveal,
         sessionWordsReviewed: 0,
         isLoadingSession: false,
       });
@@ -187,7 +188,7 @@ export const useAppStore = create<AppState>((set, get) => ({
 
   rateCard: (rating: Rating) => {
     const state = get();
-    const { sessionQueue, sessionIndex, reviewStates } = state;
+    const { sessionQueue, sessionIndex, reviewStates, settings } = state;
 
     if (sessionIndex >= sessionQueue.length) return;
 
@@ -209,7 +210,7 @@ export const useAppStore = create<AppState>((set, get) => ({
         reviewStates: newReviewStates,
         sessionIndex: nextIndex,
         isSessionActive: false,
-        isRevealed: false,
+        isRevealed: settings.autoReveal,
         sessionWordsReviewed: newWordsReviewed,
         streak: updatedStreak,
       });
@@ -217,7 +218,7 @@ export const useAppStore = create<AppState>((set, get) => ({
       set({
         reviewStates: newReviewStates,
         sessionIndex: nextIndex,
-        isRevealed: false,
+        isRevealed: settings.autoReveal,
         sessionWordsReviewed: newWordsReviewed,
       });
     }

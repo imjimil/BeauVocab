@@ -59,10 +59,12 @@ const DEFAULT_SETTINGS: UserSettings = {
   sessionSize: 12,
   soundEnabled: true,
   hapticEnabled: true,
+  autoReveal: false,
 };
 
 export function getSettings(): UserSettings {
-  return getJSON<UserSettings>(KEYS.settings, DEFAULT_SETTINGS);
+  const stored = getJSON<Partial<UserSettings>>(KEYS.settings, {});
+  return { ...DEFAULT_SETTINGS, ...stored };
 }
 
 export function saveSettings(settings: UserSettings): void {

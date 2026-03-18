@@ -118,11 +118,26 @@ export default function SettingsPage() {
           />
         </SettingCard>
 
+        {/* Auto reveal toggle */}
+        <SettingCard
+          title="Auto-reveal"
+          description="Show the answer automatically"
+          delay={0.18}
+        >
+          <Toggle
+            enabled={settings.autoReveal}
+            onToggle={() => {
+              haptic("tap");
+              updateSettings({ autoReveal: !settings.autoReveal });
+            }}
+          />
+        </SettingCard>
+
         {/* Sound toggle */}
         <SettingCard
           title="Sound Effects"
           description="Play sounds on card actions"
-          delay={0.2}
+          delay={0.22}
         >
           <Toggle
             enabled={settings.soundEnabled}
@@ -138,7 +153,7 @@ export default function SettingsPage() {
         <SettingCard
           title="Haptic Feedback"
           description="Vibrate on interactions"
-          delay={0.25}
+          delay={0.27}
         >
           <Toggle
             enabled={settings.hapticEnabled}
