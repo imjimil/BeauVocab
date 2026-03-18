@@ -7,12 +7,14 @@ No accounts. No servers. Everything runs locally.
 ## Features
 
 - **Spaced Repetition** — SM-2 inspired algorithm adapts to how well you know each word
-- **94 Curated Words & Expressions** — Intermediate-level vocabulary across 8 topic packs
+- **Curated + Generated Vocabulary** — Core curated set plus auto-generated bands (beginner / intermediate / advanced)
 - **Québec-Focused** — Includes colloquial terms like *char*, *dépanneur*, *pantoute*, and cultural notes
-- **Topic Packs** — Daily Essentials, Work, Immigration & PR, Housing, Healthcare, Food, Social, Québec Expressions
-- **Short Sessions** — 12 cards per session by default, configurable
+- **Topic Packs** — Daily Essentials, Work, Immigration & PR, Housing, Healthcare, Food, Social, and more
+- **Short Sessions** — 12 cards per session by default, configurable, with optional auto-reveal
 - **Streak Tracking** — Local streak counter to build a daily habit
 - **Offline-Ready** — All data stored in localStorage
+- **Pack Progress** — Per-pack learned/mastered counts and progress bars
+- **List View & Mini Sessions** — Browse words in each pack, filter by status, and spin up ad‑hoc review sessions from a list
 
 ## Tech Stack
 
@@ -35,9 +37,11 @@ Open [http://localhost:3000](http://localhost:3000) on your phone or browser.
 
 ```
 src/
-├── app/          # Next.js pages (Home, Session, Packs, Settings)
-├── components/   # UI components (WordCard, PackCard, DifficultyButtons, etc.)
-├── data/         # Curated vocabulary and pack definitions
+├── app/          # Next.js pages (Home, Session, Packs, Pack Detail, Settings)
+├── components/   # UI components (WordCard, PackCard, PackWordList, DifficultyButtons, etc.)
+├── data/         # Curated vocabulary, generated word bands, pack definitions
 ├── hooks/        # Custom React hooks
-└── lib/          # SRS engine, storage layer, Zustand store, types
+└── lib/          # SRS engine, storage layer, content helpers, Zustand store, types
+scripts/
+└── audit-examples.mjs  # Heuristic checker for low-quality example sentences in generated vocab (Deprecated - used only once to audit the generated vocab)
 ```
