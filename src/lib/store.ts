@@ -29,6 +29,7 @@ import {
   getTotalCount,
   getPackCounts,
   getAllItems,
+  getItemsByIds,
 } from "@/lib/content";
 
 interface AppState {
@@ -52,6 +53,7 @@ interface AppState {
   loadPackIndex: () => Promise<void>;
 
   startSession: (packId?: string) => Promise<void>;
+  startAdHocSession: (wordIds: string[]) => Promise<void>;
   revealCard: () => void;
   rateCard: (rating: Rating) => void;
   endSession: () => void;
@@ -204,6 +206,45 @@ export const useAppStore = create<AppState>((set, get) => ({
       });
     } catch (error) {
       console.error("Failed to start session:", error);
+      set({ isLoadingSession: false });
+    }
+  },
+
+  startAdHocSession: async (wordIds: string[]) => {
+    set({ isLoadingSession: true });
+
+    try {
+      const state = get();
+      const settings = state.settings;
+
+      const uniqueIds = Array.from(new Set(wordIds)).filter(Boolean);
+      const items = await getItemsByIds(uniqueIds);
+
+      const reviewStates = { ...state.reviewStates };
+      items.forEach((item) => {
+        if (!reviewStates[item.id]) {
+          reviewStates[item.id] = createInitialReviewState(item.id);
+        }
+      });
+
+      const queue: SessionCard[] = items.map((item) => ({
+        item,
+        reviewState: reviewStates[item.id],
+        isNew: isNew(reviewStates[item.id]),
+      }));
+
+      saveAllReviewStates(reviewStates);
+      set({
+        reviewStates,
+        sessionQueue: queue,
+        sessionIndex: 0,
+        isSessionActive: true,
+        isRevealed: settings.autoReveal,
+        sessionWordsReviewed: 0,
+        isLoadingSession: false,
+      });
+    } catch (error) {
+      console.error("Failed to start ad-hoc session:", error);
       set({ isLoadingSession: false });
     }
   },
