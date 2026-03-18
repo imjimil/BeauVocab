@@ -1,0 +1,68 @@
+import { Pack } from "@/lib/types";
+
+export const packs: Pack[] = [
+  {
+    id: "daily-essentials",
+    name: "Daily Essentials",
+    description: "Core vocabulary for everyday life in Québec",
+    icon: "☀️",
+    color: "#FF6B4A",
+    itemCount: 0,
+  },
+  {
+    id: "work-office",
+    name: "Workplace & Office",
+    description: "Navigate the Québec work environment with confidence",
+    icon: "💼",
+    color: "#6366F1",
+    itemCount: 0,
+  },
+  {
+    id: "immigration-pr",
+    name: "Immigration & PR",
+    description: "Terms you'll need for your permanent residency process",
+    icon: "📋",
+    color: "#2563EB",
+    itemCount: 0,
+  },
+  {
+    id: "housing-apartment",
+    name: "Housing & Apartment",
+    description: "Find and manage your home like a local",
+    icon: "🏠",
+    color: "#14B8A6",
+    itemCount: 0,
+  },
+  {
+    id: "healthcare",
+    name: "Healthcare & Body",
+    description: "Medical vocabulary for doctor visits and pharmacies",
+    icon: "🏥",
+    color: "#EC4899",
+    itemCount: 0,
+  },
+  {
+    id: "food-groceries",
+    name: "Food & Groceries",
+    description: "Shop, cook, and eat your way through Québec",
+    icon: "🍽️",
+    color: "#EAB308",
+    itemCount: 0,
+  },
+  {
+    id: "social-smalltalk",
+    name: "Social & Small Talk",
+    description: "Make friends and have real conversations",
+    icon: "💬",
+    color: "#8B5CF6",
+    itemCount: 0,
+  },
+  {
+    id: "quebec-expressions",
+    name: "Québec Expressions",
+    description: "Uniquely Québécois phrases that locals actually use",
+    icon: "⚜️",
+    color: "#0EA5E9",
+    itemCount: 0,
+  },
+];
