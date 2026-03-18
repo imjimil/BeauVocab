@@ -24,7 +24,12 @@ import {
   recordSession,
   saveAllReviewStates,
 } from "@/lib/storage";
-import { getSessionItems, getTotalCount, getPackCounts } from "@/lib/content";
+import {
+  getSessionItems,
+  getTotalCount,
+  getPackCounts,
+  getAllItems,
+} from "@/lib/content";
 
 interface AppState {
   reviewStates: Record<string, ReviewState>;
@@ -39,9 +44,12 @@ interface AppState {
   isLoadingSession: boolean;
   totalItemCount: number;
   packCounts: Record<string, number>;
+  packItemIds: Record<string, string[]>;
+  isLoadingPackIndex: boolean;
 
   hydrate: () => void;
   loadCounts: () => Promise<void>;
+  loadPackIndex: () => Promise<void>;
 
   startSession: (packId?: string) => Promise<void>;
   revealCard: () => void;
@@ -86,6 +94,8 @@ export const useAppStore = create<AppState>((set, get) => ({
   isLoadingSession: false,
   totalItemCount: 0,
   packCounts: {},
+  packItemIds: {},
+  isLoadingPackIndex: false,
 
   hydrate: () => {
     const reviewStates = getAllReviewStates();
@@ -94,6 +104,7 @@ export const useAppStore = create<AppState>((set, get) => ({
     set({ reviewStates, settings, streak, isHydrated: true });
 
     get().loadCounts();
+    get().loadPackIndex();
   },
 
   loadCounts: async () => {
@@ -102,6 +113,21 @@ export const useAppStore = create<AppState>((set, get) => ({
       getPackCounts(),
     ]);
     set({ totalItemCount: total, packCounts: packCts });
+  },
+
+  loadPackIndex: async () => {
+    set({ isLoadingPackIndex: true });
+    try {
+      const items = await getAllItems();
+      const byPack: Record<string, string[]> = {};
+      for (const item of items) {
+        (byPack[item.packId] ||= []).push(item.id);
+      }
+      set({ packItemIds: byPack, isLoadingPackIndex: false });
+    } catch (error) {
+      console.error("Failed to load pack index:", error);
+      set({ isLoadingPackIndex: false });
+    }
   },
 
   startSession: async (packId?: string) => {
@@ -261,18 +287,25 @@ export const useAppStore = create<AppState>((set, get) => ({
   },
 
   getPackProgress: (packId: string) => {
-    const { packCounts, reviewStates } = get();
-    const total = packCounts[packId] || 0;
+    const { packCounts, reviewStates, packItemIds } = get();
+    const ids = packItemIds[packId] || [];
+    const total = ids.length || packCounts[packId] || 0;
     let learned = 0;
     let mastered = 0;
 
-    Object.values(reviewStates).forEach((rs) => {
+    for (const id of ids) {
+      const rs = reviewStates[id];
+      if (!rs) continue;
       if (!isNew(rs)) {
         learned++;
         if (rs.interval >= 21) mastered++;
       }
-    });
+    }
 
-    return { total, learned: Math.min(learned, total), mastered: Math.min(mastered, total) };
+    return {
+      total,
+      learned: Math.min(learned, total),
+      mastered: Math.min(mastered, total),
+    };
   },
 }));
