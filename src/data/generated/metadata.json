@@ -1,28 +1,34 @@
 {
-  "totalGenerated": 5000,
+  "totalGenerated": 8000,
   "bands": {
-    "beginner": 800,
-    "intermediate": 1117,
-    "advanced": 3083
+    "beginner": 957,
+    "intermediate": 1381,
+    "advanced": 5662
   },
   "packCounts": {
-    "daily-essentials": 3895,
-    "food-groceries": 189,
-    "emotions": 60,
-    "time-schedule": 55,
-    "shopping": 43,
-    "social-smalltalk": 51,
-    "body-appearance": 119,
-    "work-office": 64,
+    "daily-essentials": 6605,
+    "quebec-expressions": 108,
+    "emotions": 64,
+    "social-smalltalk": 42,
+    "body-appearance": 133,
+    "nature": 69,
+    "time-schedule": 38,
+    "legal-admin": 232,
+    "housing-apartment": 45,
+    "work-office": 139,
+    "healthcare": 141,
+    "shopping": 53,
+    "technology": 39,
     "transport": 65,
-    "healthcare": 49,
-    "education": 35,
-    "immigration-pr": 19,
-    "legal-admin": 37,
-    "housing-apartment": 110,
-    "technology": 28,
-    "weather": 66,
-    "travel": 21,
-    "nature": 94
-  }
+    "weather": 55,
+    "food-groceries": 86,
+    "education": 59,
+    "immigration-pr": 7,
+    "travel": 20
+  },
+  "source": {
+    "frequency": "Hermit Dave / OpenSubtitles 2018 fr_50k",
+    "dictionary": "kaikki.org English-Wiktionary French (extracted 2026-03-25)"
+  },
+  "generatedAt": "2026-04-27T00:29:27.847Z"
 }

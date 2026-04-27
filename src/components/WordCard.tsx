@@ -82,12 +82,15 @@ export function WordCard({ card, isRevealed, onReveal }: WordCardProps) {
             {item.french}
           </h2>
 
-          {posLabel && (
+          {(posLabel || item.ipa) && (
             <p
-              className="text-xs font-medium mt-1"
+              className="text-xs font-medium mt-1 flex items-center gap-2 flex-wrap"
               style={{ color: "var(--text-muted)" }}
             >
-              {posLabel}
+              {posLabel && <span>{posLabel}</span>}
+              {item.ipa && (
+                <span className="font-mono opacity-70">{item.ipa}</span>
+              )}
             </p>
           )}
 
@@ -124,16 +127,41 @@ export function WordCard({ card, isRevealed, onReveal }: WordCardProps) {
                   {item.english}
                 </p>
 
+                {item.example && (
+                  <div
+                    className="mt-3 rounded-xl px-4 py-3"
+                    style={{
+                      background: "var(--bg-card)",
+                      border: "1px solid var(--border)",
+                    }}
+                  >
+                    <p
+                      className="text-sm font-medium italic leading-relaxed"
+                      style={{ color: "var(--text)" }}
+                    >
+                      &ldquo;{item.example}&rdquo;
+                    </p>
+                    {item.exampleTranslation && (
+                      <p
+                        className="text-xs mt-1.5 leading-relaxed"
+                        style={{ color: "var(--text-muted)" }}
+                      >
+                        {item.exampleTranslation}
+                      </p>
+                    )}
+                  </div>
+                )}
+
                 {item.hint && (
                   <div
-                    className="mt-3 flex items-start gap-2 px-3 py-2 rounded-lg text-xs"
+                    className="mt-3 flex items-start gap-2 px-3 py-2.5 rounded-xl text-xs"
                     style={{
                       background: "var(--accent-blue-soft)",
                       color: "var(--accent-blue)",
                     }}
                   >
                     <span className="shrink-0 mt-0.5">💡</span>
-                    <span className="font-medium">{item.hint}</span>
+                    <span className="font-medium leading-relaxed">{item.hint}</span>
                   </div>
                 )}
               </div>

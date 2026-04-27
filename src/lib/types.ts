@@ -31,12 +31,13 @@ export interface VocabItem {
   difficultyBand: DifficultyBand;
   tags: Tag[];
   isQuebec: boolean;
-  example: string;
-  exampleTranslation: string;
+  example?: string;
+  exampleTranslation?: string;
   packId: string;
   hint?: string;
   pos?: string;
-  gender?: string;
+  gender?: "m" | "f" | "mf" | "";
+  ipa?: string;
 }
 
 export interface Pack {

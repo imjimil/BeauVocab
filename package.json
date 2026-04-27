@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "audit:examples": "node scripts/audit-examples.mjs"
+    "audit:examples": "node scripts/audit-examples.mjs",
+    "build:vocab": "node scripts/build-vocab.mjs",
+    "build:vocab:refresh": "node scripts/build-vocab.mjs --refresh"
   },
   "dependencies": {
     "framer-motion": "^12.38.0",

@@ -248,24 +248,64 @@ export function PackWordList({
                       className="px-4 pb-4 pt-0"
                       style={{ background: "var(--bg-card)" }}
                     >
+                      {item.example && (
+                        <div
+                          className="mt-2 rounded-xl px-3 py-2.5"
+                          style={{
+                            background: "var(--bg-subtle)",
+                            border: "1px solid var(--border)",
+                          }}
+                        >
+                          <p
+                            className="text-xs font-medium italic leading-relaxed"
+                            style={{ color: "var(--text)" }}
+                          >
+                            &ldquo;{item.example}&rdquo;
+                          </p>
+                          {item.exampleTranslation && (
+                            <p
+                              className="text-[11px] mt-1 leading-relaxed"
+                              style={{ color: "var(--text-muted)" }}
+                            >
+                              {item.exampleTranslation}
+                            </p>
+                          )}
+                        </div>
+                      )}
+
                       {item.hint && (
                         <div
-                          className="mt-2 px-3 py-2 rounded-xl text-xs font-medium"
+                          className="mt-2 flex items-start gap-1.5 px-3 py-2 rounded-xl text-xs font-medium"
                           style={{
                             background: "var(--accent-blue-soft)",
                             color: "var(--accent-blue)",
                           }}
                         >
-                          {item.hint}
+                          <span className="shrink-0">💡</span>
+                          <span>{item.hint}</span>
                         </div>
                       )}
 
                       <div className="mt-3 flex items-center justify-between gap-3">
                         <div
-                          className="text-xs"
+                          className="text-xs flex items-center gap-2 flex-wrap"
                           style={{ color: "var(--text-muted)" }}
                         >
-                          Tap to collapse · Select to review in a session
+                          {item.pos && (
+                            <span>
+                              {item.pos}
+                              {item.gender === "m"
+                                ? " (m)"
+                                : item.gender === "f"
+                                  ? " (f)"
+                                  : ""}
+                            </span>
+                          )}
+                          {item.ipa && (
+                            <span className="font-mono opacity-70">
+                              {item.ipa}
+                            </span>
+                          )}
                         </div>
                         <motion.button
                           whileTap={{ scale: 0.97 }}

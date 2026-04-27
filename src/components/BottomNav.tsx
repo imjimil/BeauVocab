@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 const navItems = [
   { href: "/", label: "Home", icon: HomeIcon },
   { href: "/packs", label: "Packs", icon: PacksIcon },
+  { href: "/browse", label: "Browse", icon: BrowseIcon },
   { href: "/settings", label: "Settings", icon: SettingsIcon },
 ];
 
@@ -22,12 +23,15 @@ export function BottomNav() {
     >
       <div className="max-w-lg mx-auto flex items-center justify-around py-2">
         {navItems.map((item) => {
-          const isActive = pathname === item.href;
+          const isActive =
+            item.href === "/"
+              ? pathname === "/"
+              : pathname?.startsWith(item.href) ?? false;
           return (
             <Link
               key={item.href}
               href={item.href}
-              className="flex flex-col items-center gap-0.5 py-1 px-4 relative"
+              className="flex flex-col items-center gap-0.5 py-1 px-3 relative"
             >
               {isActive && (
                 <motion.div
@@ -70,6 +74,16 @@ function PacksIcon({ active }: { active: boolean }) {
       <rect x="14" y="3" width="7" height="7" rx="1" />
       <rect x="3" y="14" width="7" height="7" rx="1" />
       <rect x="14" y="14" width="7" height="7" rx="1" />
+    </svg>
+  );
+}
+
+function BrowseIcon({ active }: { active: boolean }) {
+  const color = active ? "var(--primary)" : "var(--text-muted)";
+  return (
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <circle cx="11" cy="11" r="7" />
+      <path d="M21 21l-4.3-4.3" />
     </svg>
   );
 }
